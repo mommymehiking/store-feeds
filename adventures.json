@@ -32,7 +32,7 @@
           },
           "price": "130.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 7
         },
         {
           "options": {
@@ -1367,7 +1367,7 @@
           },
           "price": "74.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 1
         },
         {
           "options": {
@@ -1387,7 +1387,7 @@
           },
           "price": "84.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 1
         },
         {
           "options": {
@@ -1407,7 +1407,7 @@
           },
           "price": "94.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 1
         },
         {
           "options": {
@@ -1427,7 +1427,7 @@
           },
           "price": "104.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 1
         },
         {
           "options": {
@@ -1447,7 +1447,7 @@
           },
           "price": "84.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 1
         },
         {
           "options": {
@@ -1467,7 +1467,7 @@
           },
           "price": "94.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 1
         },
         {
           "options": {
@@ -1487,7 +1487,7 @@
           },
           "price": "104.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 1
         },
         {
           "options": {
@@ -1507,7 +1507,7 @@
           },
           "price": "114.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 1
         },
         {
           "options": {
@@ -1527,7 +1527,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 1
         },
         {
           "options": {
@@ -1547,7 +1547,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 1
         },
         {
           "options": {
@@ -1567,7 +1567,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 1
         },
         {
           "options": {
@@ -1587,7 +1587,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 1
         },
         {
           "options": {
@@ -1676,7 +1676,7 @@
           "alt": "Collage: monarch butterflies clustered on a eucalyptus branch, a child pointing up into the trees, and families exploring the beach and tidepools."
         }
       ],
-      "updated": "2026-11-24T16:26:36.208000Z"
+      "updated": "2026-11-27T05:55:40.455000Z"
     },
     {
       "title": "Pinnacles Easter Camping: Bat Caves & Condors",
