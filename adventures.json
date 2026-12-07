@@ -959,7 +959,7 @@
           },
           "price": "64.00",
           "on_sale": false,
-          "stock": 4
+          "stock": 0
         },
         {
           "options": {
@@ -969,7 +969,7 @@
           },
           "price": "74.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 11
         },
         {
           "options": {
@@ -979,7 +979,7 @@
           },
           "price": "74.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 0
         },
         {
           "options": {
@@ -989,7 +989,7 @@
           },
           "price": "84.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 16
         },
         {
           "options": {
@@ -999,7 +999,7 @@
           },
           "price": "84.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 0
         },
         {
           "options": {
@@ -1009,7 +1009,7 @@
           },
           "price": "94.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 16
         },
         {
           "options": {
@@ -1019,7 +1019,7 @@
           },
           "price": "94.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 0
         },
         {
           "options": {
@@ -1029,7 +1029,7 @@
           },
           "price": "104.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 16
         },
         {
           "options": {
@@ -1039,7 +1039,7 @@
           },
           "price": "74.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 0
         },
         {
           "options": {
@@ -1049,7 +1049,7 @@
           },
           "price": "84.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 16
         },
         {
           "options": {
@@ -1059,7 +1059,7 @@
           },
           "price": "84.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 0
         },
         {
           "options": {
@@ -1069,7 +1069,7 @@
           },
           "price": "94.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 16
         },
         {
           "options": {
@@ -1079,7 +1079,7 @@
           },
           "price": "94.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 0
         },
         {
           "options": {
@@ -1089,7 +1089,7 @@
           },
           "price": "104.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 16
         },
         {
           "options": {
@@ -1099,7 +1099,7 @@
           },
           "price": "104.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 0
         },
         {
           "options": {
@@ -1109,7 +1109,7 @@
           },
           "price": "114.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 16
         },
         {
           "options": {
@@ -1119,7 +1119,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -1139,7 +1139,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -1159,7 +1159,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -1179,7 +1179,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
