@@ -969,7 +969,7 @@
           },
           "price": "74.00",
           "on_sale": false,
-          "stock": 11
+          "stock": 10
         },
         {
           "options": {
@@ -1298,7 +1298,7 @@
           },
           "price": "66.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 4
         },
         {
           "options": {
