@@ -567,7 +567,7 @@
           },
           "price": "220.00",
           "on_sale": false,
-          "stock": 2
+          "stock": 0
         },
         {
           "options": {
@@ -575,7 +575,7 @@
           },
           "price": "250.00",
           "on_sale": false,
-          "stock": 5
+          "stock": 0
         },
         {
           "options": {
@@ -591,7 +591,7 @@
           },
           "price": "240.00",
           "on_sale": false,
-          "stock": 7
+          "stock": 0
         },
         {
           "options": {
@@ -599,7 +599,7 @@
           },
           "price": "270.00",
           "on_sale": false,
-          "stock": 5
+          "stock": 0
         },
         {
           "options": {
@@ -929,6 +929,106 @@
           "price": "0.00",
           "on_sale": false,
           "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "One-time credit transfer",
+            "Children": "1",
+            "Rate": "Early bird (until Jan. 11)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "One-time credit transfer",
+            "Children": "1",
+            "Rate": "Regular (after Jan. 11)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "One-time credit transfer",
+            "Children": "2",
+            "Rate": "Early bird (until Jan. 11)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "One-time credit transfer",
+            "Children": "2",
+            "Rate": "Regular (after Jan. 11)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "One-time credit transfer",
+            "Children": "3",
+            "Rate": "Early bird (until Jan. 11)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "One-time credit transfer",
+            "Children": "3",
+            "Rate": "Regular (after Jan. 11)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "One-time credit transfer",
+            "Children": "4",
+            "Rate": "Early bird (until Jan. 11)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "One-time credit transfer",
+            "Children": "4",
+            "Rate": "Regular (after Jan. 11)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "One-time credit transfer",
+            "Children": "5+",
+            "Rate": "Early bird (until Jan. 11)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "One-time credit transfer",
+            "Children": "5+",
+            "Rate": "Regular (after Jan. 11)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
         }
       ],
       "images": [
@@ -937,7 +1037,7 @@
           "alt": "Collage on the Peninsula: a yellow banana slug, families hiking, a large group waving beneath a giant redwood, and fungi on the forest floor."
         }
       ],
-      "updated": "2026-11-10T00:56:14.609000Z"
+      "updated": "2026-12-11T19:44:38.698000Z"
     },
     {
       "title": "Winter Waterfalls, Banana Slugs & Colorful Mushrooms",
