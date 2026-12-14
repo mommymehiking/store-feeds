@@ -21,7 +21,7 @@
           },
           "price": "80.00",
           "on_sale": false,
-          "stock": 6
+          "stock": 0
         },
         {
           "options": {
@@ -32,7 +32,7 @@
           },
           "price": "130.00",
           "on_sale": false,
-          "stock": 7
+          "stock": 0
         },
         {
           "options": {
@@ -43,7 +43,7 @@
           },
           "price": "100.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 14
         },
         {
           "options": {
@@ -54,7 +54,7 @@
           },
           "price": "150.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 15
         },
         {
           "options": {
@@ -65,7 +65,7 @@
           },
           "price": "90.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 0
         },
         {
           "options": {
@@ -76,7 +76,7 @@
           },
           "price": "140.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 0
         },
         {
           "options": {
@@ -87,7 +87,7 @@
           },
           "price": "110.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 16
         },
         {
           "options": {
@@ -98,7 +98,7 @@
           },
           "price": "160.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 16
         },
         {
           "options": {
@@ -109,7 +109,7 @@
           },
           "price": "100.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 0
         },
         {
           "options": {
@@ -120,7 +120,7 @@
           },
           "price": "150.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 0
         },
         {
           "options": {
@@ -131,7 +131,7 @@
           },
           "price": "120.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 16
         },
         {
           "options": {
@@ -142,7 +142,7 @@
           },
           "price": "170.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 16
         },
         {
           "options": {
@@ -153,7 +153,7 @@
           },
           "price": "110.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 0
         },
         {
           "options": {
@@ -164,7 +164,7 @@
           },
           "price": "160.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 0
         },
         {
           "options": {
@@ -175,7 +175,7 @@
           },
           "price": "130.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 16
         },
         {
           "options": {
@@ -186,7 +186,7 @@
           },
           "price": "180.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 16
         },
         {
           "options": {
@@ -197,7 +197,7 @@
           },
           "price": "100.00",
           "on_sale": false,
-          "stock": 7
+          "stock": 0
         },
         {
           "options": {
@@ -208,7 +208,7 @@
           },
           "price": "150.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 0
         },
         {
           "options": {
@@ -219,7 +219,7 @@
           },
           "price": "120.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 15
         },
         {
           "options": {
@@ -230,7 +230,7 @@
           },
           "price": "170.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 16
         },
         {
           "options": {
@@ -241,7 +241,7 @@
           },
           "price": "110.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 0
         },
         {
           "options": {
@@ -252,7 +252,7 @@
           },
           "price": "160.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 0
         },
         {
           "options": {
@@ -263,7 +263,7 @@
           },
           "price": "130.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 16
         },
         {
           "options": {
@@ -274,7 +274,7 @@
           },
           "price": "180.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 16
         },
         {
           "options": {
@@ -285,7 +285,7 @@
           },
           "price": "120.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 0
         },
         {
           "options": {
@@ -296,7 +296,7 @@
           },
           "price": "170.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 0
         },
         {
           "options": {
@@ -307,7 +307,7 @@
           },
           "price": "140.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 16
         },
         {
           "options": {
@@ -318,7 +318,7 @@
           },
           "price": "190.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 16
         },
         {
           "options": {
@@ -329,7 +329,7 @@
           },
           "price": "130.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 0
         },
         {
           "options": {
@@ -340,7 +340,7 @@
           },
           "price": "180.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 0
         },
         {
           "options": {
@@ -351,7 +351,7 @@
           },
           "price": "150.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 16
         },
         {
           "options": {
@@ -362,7 +362,7 @@
           },
           "price": "200.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 16
         },
         {
           "options": {
@@ -373,7 +373,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -384,7 +384,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -417,7 +417,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -428,7 +428,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -461,7 +461,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -472,7 +472,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -505,7 +505,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -516,7 +516,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -567,7 +567,7 @@
           },
           "price": "220.00",
           "on_sale": false,
-          "stock": 1
+          "stock": 0
         },
         {
           "options": {
@@ -1038,267 +1038,6 @@
         }
       ],
       "updated": "2026-12-11T19:44:38.698000Z"
-    },
-    {
-      "title": "Winter Waterfalls, Banana Slugs & Colorful Mushrooms",
-      "url": "https://familyadventuresquad.org/adventures/p/12/13-winter-waterfall-ladybugs-banana-slugs-southbay",
-      "tags": [
-        "Sun‚ Dec 13",
-        "South Bay",
-        "Easy",
-        "All ages"
-      ],
-      "description_html": "<p>Rushing winter waterfalls, leopard-spotted banana slugs and a hunt for colorful mushrooms, on an easy, stroller-friendly trail.</p><h3><strong>Sunday, Dec. 13, 2026, 10:30 a.m. — 12:45 p.m. • South Bay</strong></h3><h3><strong>Join us for a winter wonderland adventure where we’ll explore rushing waterfalls, spot leopard-spotted banana slugs and hunt for the coolest, most colorful mushrooms on the forest floor! 🍄💦</strong></h3><h3><strong>🥳 PART OF OUR WINTER BUNDLE: WATERFALLS + REDWOODS 🥳</strong></h3><p>Your whole winter season, planned for you and your family — with our signature outings! ❄️</p><p>We have so much FUN on these adventures — they sell out every year — so this season we're capping numbers and prioritizing families who choose the bundle first. Book both winter day trips in one go, and your family saves at least $20 compared to booking each one separately.</p><p>You can still drop in on just this day trip by booking on this page, but <strong>bundle families get priority booking and guaranteed spots on both dates. Drop-in spots will be limited.</strong></p><p><strong>💦 12/13 — Winter Waterfall Wonderland, Leopard-Spotted Banana Slugs + Colorful Mushroom Hunt (South Bay)</strong></p><p><strong>🐌 1/18 — MLK Day: Banana Slug Bonanza, 1,700-Year-Old Redwood + Ancient Ocean Rocks (Peninsula)</strong></p><p><strong>SIGN UP FOR THE BUNDLE HERE: </strong><a rel=\"noopener\" href=\"https://familyadventuresquad.org/bundles/p/winter-wonders-family-adventure-bundle\"><strong>Winter Bundle: Waterfalls + Redwoods</strong></a></p><p><strong>FOR THE WINTER WATERFALL, HERE'S WHAT TO EXPECT:</strong></p><p><strong>Winter waterfalls in full force 💦</strong>: This is a seriously special hike since there are so many gorgeous waterfalls! Beautiful backdrops for family photos and so fun to splash in (if you dare brave the cold!).</p><p><strong>Fungi hunt 🍄</strong>: Try to find the turkey tail fungi growing along the logs! Winter is actually one of the best times for fungi spotting, and after a good rain they pop up everywhere. There are quite a few other varieties as well, and we can have some fun learning the names of all of them!</p><p><strong>Leopard spotted banana slugs 🟢</strong>: Perhaps you've seen a yellow banana slug, but have you seen a leopard-spotted GREEN banana slug?! The color of the slugs can vary depending on their diet and the amount of moisture in their environment, and the slugs in this area are rather strikingly different than their yellow cousins!</p><p><strong>Colorful mushrooms 🍄🌈</strong>: Winter rains bring out the coolest, most colorful mushrooms on the forest floor, and the kids love racing to find the brightest one of the day! (Look, don’t touch!)</p><p><strong>Rock climbing fun 🧗‍♀️</strong>: Got some adventurous climbers? There are some fun rock scrambling opportunities along the trail where the kiddos can test their climbing skills!</p><p>🔍 <strong>Scavenger Hunt:</strong> Your kids will embark on a fun scavenger hunt and get a non-edible treat!</p><p>👨‍👩‍👧‍👦 <strong>Meet Other Families:</strong> Connect with other adventurous families and enjoy the great outdoors together!</p><p><strong>We look forward to welcoming you + your family on the trail! </strong></p>",
-      "currency": "USD",
-      "variants": [
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "Up to 2",
-            "Rate": "Early bird (until Dec. 6)"
-          },
-          "price": "64.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "Up to 2",
-            "Rate": "Regular (after Dec. 6)"
-          },
-          "price": "74.00",
-          "on_sale": false,
-          "stock": 10
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "3",
-            "Rate": "Early bird (until Dec. 6)"
-          },
-          "price": "74.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "3",
-            "Rate": "Regular (after Dec. 6)"
-          },
-          "price": "84.00",
-          "on_sale": false,
-          "stock": 16
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "4",
-            "Rate": "Early bird (until Dec. 6)"
-          },
-          "price": "84.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "4",
-            "Rate": "Regular (after Dec. 6)"
-          },
-          "price": "94.00",
-          "on_sale": false,
-          "stock": 16
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "5+",
-            "Rate": "Early bird (until Dec. 6)"
-          },
-          "price": "94.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "5+",
-            "Rate": "Regular (after Dec. 6)"
-          },
-          "price": "104.00",
-          "on_sale": false,
-          "stock": 16
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "Up to 2",
-            "Rate": "Early bird (until Dec. 6)"
-          },
-          "price": "74.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "Up to 2",
-            "Rate": "Regular (after Dec. 6)"
-          },
-          "price": "84.00",
-          "on_sale": false,
-          "stock": 16
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "3",
-            "Rate": "Early bird (until Dec. 6)"
-          },
-          "price": "84.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "3",
-            "Rate": "Regular (after Dec. 6)"
-          },
-          "price": "94.00",
-          "on_sale": false,
-          "stock": 16
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "4",
-            "Rate": "Early bird (until Dec. 6)"
-          },
-          "price": "94.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "4",
-            "Rate": "Regular (after Dec. 6)"
-          },
-          "price": "104.00",
-          "on_sale": false,
-          "stock": 16
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "5+",
-            "Rate": "Early bird (until Dec. 6)"
-          },
-          "price": "104.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "5+",
-            "Rate": "Regular (after Dec. 6)"
-          },
-          "price": "114.00",
-          "on_sale": false,
-          "stock": 16
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "Up to 2",
-            "Rate": "Early bird (until Dec. 6)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "Up to 2",
-            "Rate": "Regular (after Dec. 6)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "3",
-            "Rate": "Early bird (until Dec. 6)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "3",
-            "Rate": "Regular (after Dec. 6)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "4",
-            "Rate": "Early bird (until Dec. 6)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "4",
-            "Rate": "Regular (after Dec. 6)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "5+",
-            "Rate": "Early bird (until Dec. 6)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "5+",
-            "Rate": "Regular (after Dec. 6)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        }
-      ],
-      "images": [
-        {
-          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/b2c5a4fd-20ab-4629-9cb0-ddc7adfc063d/south-bay-family-winter-waterfalls.jpg",
-          "alt": "Collage in the South Bay: a mom and son at a winter waterfall, a family by a mossy cascade, turkey tail fungi, mushrooms, clustered ladybugs and a spotted banana slug."
-        }
-      ],
-      "updated": "2026-11-24T06:38:41.337000Z"
     },
     {
       "title": "Pinnacles Easter Camping: Bat Caves & Condors",
