@@ -16,29 +16,29 @@
           "options": {
             "Household": "Single-income family",
             "Children": "Up to 2",
-            "Rate": "Early bird (until Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
             "Kayaks": "1 kayak"
           },
           "price": "80.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 8
         },
         {
           "options": {
             "Household": "Single-income family",
             "Children": "Up to 2",
-            "Rate": "Early bird (until Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "130.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 8
         },
         {
           "options": {
             "Household": "Single-income family",
             "Children": "Up to 2",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Regular (after Dec. 20)",
             "Kayaks": "1 kayak"
           },
           "price": "100.00",
@@ -49,7 +49,7 @@
           "options": {
             "Household": "Single-income family",
             "Children": "Up to 2",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Regular (after Dec. 20)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "150.00",
@@ -60,29 +60,29 @@
           "options": {
             "Household": "Single-income family",
             "Children": "3",
-            "Rate": "Early bird (until Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
             "Kayaks": "1 kayak"
           },
           "price": "90.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 8
         },
         {
           "options": {
             "Household": "Single-income family",
             "Children": "3",
-            "Rate": "Early bird (until Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "140.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 8
         },
         {
           "options": {
             "Household": "Single-income family",
             "Children": "3",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Regular (after Dec. 20)",
             "Kayaks": "1 kayak"
           },
           "price": "110.00",
@@ -93,7 +93,7 @@
           "options": {
             "Household": "Single-income family",
             "Children": "3",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Regular (after Dec. 20)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "160.00",
@@ -104,29 +104,29 @@
           "options": {
             "Household": "Single-income family",
             "Children": "4",
-            "Rate": "Early bird (until Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
             "Kayaks": "1 kayak"
           },
           "price": "100.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 8
         },
         {
           "options": {
             "Household": "Single-income family",
             "Children": "4",
-            "Rate": "Early bird (until Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "150.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 8
         },
         {
           "options": {
             "Household": "Single-income family",
             "Children": "4",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Regular (after Dec. 20)",
             "Kayaks": "1 kayak"
           },
           "price": "120.00",
@@ -137,7 +137,7 @@
           "options": {
             "Household": "Single-income family",
             "Children": "4",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Regular (after Dec. 20)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "170.00",
@@ -148,29 +148,29 @@
           "options": {
             "Household": "Single-income family",
             "Children": "5+",
-            "Rate": "Early bird (until Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
             "Kayaks": "1 kayak"
           },
           "price": "110.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 8
         },
         {
           "options": {
             "Household": "Single-income family",
             "Children": "5+",
-            "Rate": "Early bird (until Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "160.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 8
         },
         {
           "options": {
             "Household": "Single-income family",
             "Children": "5+",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Regular (after Dec. 20)",
             "Kayaks": "1 kayak"
           },
           "price": "130.00",
@@ -181,7 +181,7 @@
           "options": {
             "Household": "Single-income family",
             "Children": "5+",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Regular (after Dec. 20)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "180.00",
@@ -192,29 +192,29 @@
           "options": {
             "Household": "Dual-income family",
             "Children": "Up to 2",
-            "Rate": "Early bird (until Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
             "Kayaks": "1 kayak"
           },
           "price": "100.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
             "Children": "Up to 2",
-            "Rate": "Early bird (until Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "150.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
             "Children": "Up to 2",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Regular (after Dec. 20)",
             "Kayaks": "1 kayak"
           },
           "price": "120.00",
@@ -225,7 +225,7 @@
           "options": {
             "Household": "Dual-income family",
             "Children": "Up to 2",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Regular (after Dec. 20)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "170.00",
@@ -236,29 +236,29 @@
           "options": {
             "Household": "Dual-income family",
             "Children": "3",
-            "Rate": "Early bird (until Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
             "Kayaks": "1 kayak"
           },
           "price": "110.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
             "Children": "3",
-            "Rate": "Early bird (until Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "160.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
             "Children": "3",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Regular (after Dec. 20)",
             "Kayaks": "1 kayak"
           },
           "price": "130.00",
@@ -269,7 +269,7 @@
           "options": {
             "Household": "Dual-income family",
             "Children": "3",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Regular (after Dec. 20)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "180.00",
@@ -280,29 +280,29 @@
           "options": {
             "Household": "Dual-income family",
             "Children": "4",
-            "Rate": "Early bird (until Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
             "Kayaks": "1 kayak"
           },
           "price": "120.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
             "Children": "4",
-            "Rate": "Early bird (until Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "170.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
             "Children": "4",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Regular (after Dec. 20)",
             "Kayaks": "1 kayak"
           },
           "price": "140.00",
@@ -313,7 +313,7 @@
           "options": {
             "Household": "Dual-income family",
             "Children": "4",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Regular (after Dec. 20)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "190.00",
@@ -324,29 +324,29 @@
           "options": {
             "Household": "Dual-income family",
             "Children": "5+",
-            "Rate": "Early bird (until Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
             "Kayaks": "1 kayak"
           },
           "price": "130.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
             "Children": "5+",
-            "Rate": "Early bird (until Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "180.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
             "Children": "5+",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Regular (after Dec. 20)",
             "Kayaks": "1 kayak"
           },
           "price": "150.00",
@@ -357,7 +357,7 @@
           "options": {
             "Household": "Dual-income family",
             "Children": "5+",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Regular (after Dec. 20)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "200.00",
@@ -368,29 +368,7 @@
           "options": {
             "Household": "Every 10th spot (free)",
             "Children": "Up to 2",
-            "Rate": "Early bird (until Dec. 13)",
-            "Kayaks": "1 kayak"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "Up to 2",
-            "Rate": "Early bird (until Dec. 13)",
-            "Kayaks": "2 kayaks (+$50)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "Up to 2",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
             "Kayaks": "1 kayak"
           },
           "price": "0.00",
@@ -401,7 +379,29 @@
           "options": {
             "Household": "Every 10th spot (free)",
             "Children": "Up to 2",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
+            "Kayaks": "2 kayaks (+$50)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "Up to 2",
+            "Rate": "Regular (after Dec. 20)",
+            "Kayaks": "1 kayak"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "Up to 2",
+            "Rate": "Regular (after Dec. 20)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "0.00",
@@ -412,29 +412,7 @@
           "options": {
             "Household": "Every 10th spot (free)",
             "Children": "3",
-            "Rate": "Early bird (until Dec. 13)",
-            "Kayaks": "1 kayak"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "3",
-            "Rate": "Early bird (until Dec. 13)",
-            "Kayaks": "2 kayaks (+$50)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "3",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
             "Kayaks": "1 kayak"
           },
           "price": "0.00",
@@ -445,7 +423,29 @@
           "options": {
             "Household": "Every 10th spot (free)",
             "Children": "3",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
+            "Kayaks": "2 kayaks (+$50)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "3",
+            "Rate": "Regular (after Dec. 20)",
+            "Kayaks": "1 kayak"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "3",
+            "Rate": "Regular (after Dec. 20)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "0.00",
@@ -456,29 +456,7 @@
           "options": {
             "Household": "Every 10th spot (free)",
             "Children": "4",
-            "Rate": "Early bird (until Dec. 13)",
-            "Kayaks": "1 kayak"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "4",
-            "Rate": "Early bird (until Dec. 13)",
-            "Kayaks": "2 kayaks (+$50)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "4",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
             "Kayaks": "1 kayak"
           },
           "price": "0.00",
@@ -489,7 +467,29 @@
           "options": {
             "Household": "Every 10th spot (free)",
             "Children": "4",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
+            "Kayaks": "2 kayaks (+$50)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "4",
+            "Rate": "Regular (after Dec. 20)",
+            "Kayaks": "1 kayak"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "4",
+            "Rate": "Regular (after Dec. 20)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "0.00",
@@ -500,29 +500,7 @@
           "options": {
             "Household": "Every 10th spot (free)",
             "Children": "5+",
-            "Rate": "Early bird (until Dec. 13)",
-            "Kayaks": "1 kayak"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "5+",
-            "Rate": "Early bird (until Dec. 13)",
-            "Kayaks": "2 kayaks (+$50)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "5+",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
             "Kayaks": "1 kayak"
           },
           "price": "0.00",
@@ -533,7 +511,29 @@
           "options": {
             "Household": "Every 10th spot (free)",
             "Children": "5+",
-            "Rate": "Regular (after Dec. 13)",
+            "Rate": "Early bird (until Dec. 20)",
+            "Kayaks": "2 kayaks (+$50)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "5+",
+            "Rate": "Regular (after Dec. 20)",
+            "Kayaks": "1 kayak"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "5+",
+            "Rate": "Regular (after Dec. 20)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "0.00",
@@ -547,7 +547,7 @@
           "alt": "Collage in Alameda: a family waving from a kayak with the San Francisco skyline behind, kids in a red kayak beside the USS Hornet, sea lions on a dock and kids on the beach."
         }
       ],
-      "updated": "2026-12-08T20:08:01.412000Z"
+      "updated": "2026-12-15T02:47:43.507000Z"
     },
     {
       "title": "Moms' Cozy Cabin Retreat: Fireside Connection & Yoga",
