@@ -1,6 +1,347 @@
 {
   "products": [
     {
+      "title": "Flowing Creek! Banana Slugs! Pigs, Cows, Goats!",
+      "url": "https://familyadventuresquad.org/adventures/p/south-bay-farm-animals-hike",
+      "tags": [
+        "Sun‚ Jan 10",
+        "South Bay",
+        "Easy",
+        "All ages"
+      ],
+      "description_html": "<p style=\"white-space:pre-wrap\">A fun South Bay farm that is brimming with animals, activity and water in the winter!</p><p style=\"white-space:pre-wrap\"><strong>Sunday, January 10, 2027, 10:30 a.m. — 12:30 p.m. • South Bay</strong></p><p style=\"white-space:pre-wrap\"><strong>WHAT TO EXPECT:</strong></p><p style=\"white-space:pre-wrap\">&#x1f4a6; <strong>Muddy puddles &#43; creek:</strong> Jump in muddy puddles and splash in the creek</p><p style=\"white-space:pre-wrap\">&#x1f437;&#x1f410; <strong>Farm animals:</strong> Visit cute farm animals like pigs, cows, sheep and goats</p><p style=\"white-space:pre-wrap\">&#x1f309; <strong>Bridges:</strong> Have fun running across bridges over streams</p><p style=\"white-space:pre-wrap\">&#x1f40c;&#x1f344; <strong>Banana slugs &#43; fungi:</strong> Look for banana slugs and giant, colorful fungi</p><p style=\"white-space:pre-wrap\">&#x1f331; <strong>Kids&#39; garden:</strong> Explore a garden made for kids (including a tunnel)</p><p style=\"white-space:pre-wrap\">&#x1f91d; <strong>New friends:</strong> Make new friends on the trail</p><p style=\"white-space:pre-wrap\">&#x1f50d; <strong>Scavenger hunt:</strong> Complete a fun and educational scavenger hunt with your kid</p><p style=\"white-space:pre-wrap\">&#x1f3a8; <strong>Treats &#43; coloring:</strong> Each kid gets a treat and coloring activities</p><p style=\"white-space:pre-wrap\"><strong>Difficulty level:</strong> Easy. 1 mile total with plenty of stops for snacks and lunch. Suitable for jogging strollers and wagons.</p><p style=\"white-space:pre-wrap\"><strong>Approximate location:</strong> To get an idea of drive time, <a href=\"https://goo.gl/maps/eZV9LdZytghWZopR9\" rel=\"nofollow\">map to here</a> (this is not the actual meeting point).</p><p style=\"white-space:pre-wrap\"><strong>Parking:</strong> Included and paid for by FAS!</p><p style=\"white-space:pre-wrap\"><strong>Entrance fee:</strong> We cover it!</p><p style=\"white-space:pre-wrap\"><strong>Not included:</strong> Food</p><p style=\"white-space:pre-wrap\"><strong>We look forward to welcoming you &#43; your family on the trail!</strong></p>",
+      "currency": "USD",
+      "variants": [
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "Up to 2",
+            "Rate": "Early bird (until Jan. 3)"
+          },
+          "price": "74.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "Up to 2",
+            "Rate": "Regular (after Jan. 3)"
+          },
+          "price": "84.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "3",
+            "Rate": "Early bird (until Jan. 3)"
+          },
+          "price": "94.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "3",
+            "Rate": "Regular (after Jan. 3)"
+          },
+          "price": "104.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "4",
+            "Rate": "Early bird (until Jan. 3)"
+          },
+          "price": "114.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "4",
+            "Rate": "Regular (after Jan. 3)"
+          },
+          "price": "124.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "5+",
+            "Rate": "Early bird (until Jan. 3)"
+          },
+          "price": "134.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "5+",
+            "Rate": "Regular (after Jan. 3)"
+          },
+          "price": "144.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "Up to 2",
+            "Rate": "Early bird (until Jan. 3)"
+          },
+          "price": "89.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "Up to 2",
+            "Rate": "Regular (after Jan. 3)"
+          },
+          "price": "99.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "3",
+            "Rate": "Early bird (until Jan. 3)"
+          },
+          "price": "109.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "3",
+            "Rate": "Regular (after Jan. 3)"
+          },
+          "price": "119.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "4",
+            "Rate": "Early bird (until Jan. 3)"
+          },
+          "price": "129.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "4",
+            "Rate": "Regular (after Jan. 3)"
+          },
+          "price": "139.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "5+",
+            "Rate": "Early bird (until Jan. 3)"
+          },
+          "price": "149.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "5+",
+            "Rate": "Regular (after Jan. 3)"
+          },
+          "price": "159.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "Up to 2",
+            "Rate": "Early bird (until Jan. 3)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "Up to 2",
+            "Rate": "Regular (after Jan. 3)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "3",
+            "Rate": "Early bird (until Jan. 3)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "3",
+            "Rate": "Regular (after Jan. 3)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "4",
+            "Rate": "Early bird (until Jan. 3)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "4",
+            "Rate": "Regular (after Jan. 3)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "5+",
+            "Rate": "Early bird (until Jan. 3)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "5+",
+            "Rate": "Regular (after Jan. 3)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "One-time credit transfer",
+            "Children": "Up to 2",
+            "Rate": "Early bird (until Jan. 3)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "One-time credit transfer",
+            "Children": "Up to 2",
+            "Rate": "Regular (after Jan. 3)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "One-time credit transfer",
+            "Children": "3",
+            "Rate": "Early bird (until Jan. 3)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "One-time credit transfer",
+            "Children": "3",
+            "Rate": "Regular (after Jan. 3)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "One-time credit transfer",
+            "Children": "4",
+            "Rate": "Early bird (until Jan. 3)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "One-time credit transfer",
+            "Children": "4",
+            "Rate": "Regular (after Jan. 3)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "One-time credit transfer",
+            "Children": "5+",
+            "Rate": "Early bird (until Jan. 3)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "One-time credit transfer",
+            "Children": "5+",
+            "Rate": "Regular (after Jan. 3)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        }
+      ],
+      "images": [
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/3b37eceb-9155-4c8d-86bd-8c0ce1dc3805/farm-cow-creek-banana-slug.jpg",
+          "alt": "Collage from a South Bay family farm hike: a curious brown cow, a banana slug on moss, a ladybug cluster and a shallow creek."
+        }
+      ],
+      "updated": "2026-12-24T03:35:46.561000Z"
+    },
+    {
       "title": "New Year's Day Family Kayaking: Harbor Seals & an Aircraft Carrier",
       "url": "https://familyadventuresquad.org/adventures/p/alameda-family-kayaking",
       "tags": [
@@ -21,7 +362,7 @@
           },
           "price": "80.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 2
         },
         {
           "options": {
@@ -32,7 +373,7 @@
           },
           "price": "130.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 3
         },
         {
           "options": {
@@ -65,7 +406,7 @@
           },
           "price": "90.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 3
         },
         {
           "options": {
@@ -76,7 +417,7 @@
           },
           "price": "140.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 3
         },
         {
           "options": {
@@ -109,7 +450,7 @@
           },
           "price": "100.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 3
         },
         {
           "options": {
@@ -120,7 +461,7 @@
           },
           "price": "150.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 3
         },
         {
           "options": {
@@ -153,7 +494,7 @@
           },
           "price": "110.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 3
         },
         {
           "options": {
@@ -164,7 +505,7 @@
           },
           "price": "160.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 3
         },
         {
           "options": {
@@ -197,7 +538,7 @@
           },
           "price": "100.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 3
         },
         {
           "options": {
@@ -208,7 +549,7 @@
           },
           "price": "150.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 3
         },
         {
           "options": {
@@ -241,7 +582,7 @@
           },
           "price": "110.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 3
         },
         {
           "options": {
@@ -252,7 +593,7 @@
           },
           "price": "160.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 3
         },
         {
           "options": {
@@ -285,7 +626,7 @@
           },
           "price": "120.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 3
         },
         {
           "options": {
@@ -296,7 +637,7 @@
           },
           "price": "170.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 3
         },
         {
           "options": {
@@ -329,7 +670,7 @@
           },
           "price": "130.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 3
         },
         {
           "options": {
@@ -340,7 +681,7 @@
           },
           "price": "180.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 3
         },
         {
           "options": {
@@ -547,7 +888,7 @@
           "alt": "Collage in Alameda: a family waving from a kayak with the San Francisco skyline behind, kids in a red kayak beside the USS Hornet, sea lions on a dock and kids on the beach."
         }
       ],
-      "updated": "2026-12-22T01:46:21.721000Z"
+      "updated": "2026-12-24T16:57:59.353000Z"
     },
     {
       "title": "Moms' Cozy Cabin Retreat: Fireside Connection & Yoga",
@@ -558,7 +899,7 @@
         "Easy",
         "Moms only"
       ],
-      "description_html": "<h2 style=\"white-space:pre-wrap\"><strong>Saturday, Jan. 23 — Sunday, Jan. 24, 2027</strong></h2><h2 style=\"white-space:pre-wrap\">Rediscover Your Wild Heart. Connect with Ancient Forest, Fellow Moms and Your Deepest Self</h2><p style=\"white-space:pre-wrap\">Imagine wandering through a cathedral of ancient redwoods draped in emerald moss, then journaling by a crackling fire with women who understand the beautiful exhaustion of motherhood — and sleeping to the sound of (wait for it) QUIET in a cozy cabin.</p><p style=\"white-space:pre-wrap\">January is when the Santa Cruz Mountains come alive. Winter rains turn everything impossibly green: mushrooms push up through the forest floor, banana slugs glide across the trail, and old-growth redwoods up to 12 feet across drip with moss. It&#39;s nature&#39;s season of deep rest before spring — a reminder that dormancy isn&#39;t emptiness; it&#39;s gathering strength. Just like you.</p><p style=\"white-space:pre-wrap\">All you need to bring is your sleeping bag and an open heart. We&#39;ll handle the rest.</p><h2 style=\"white-space:pre-wrap\">WHAT AWAITS YOU</h2><p style=\"white-space:pre-wrap\"><strong>&#x1f332; Ancient Redwoods in Winter</strong></p><p style=\"white-space:pre-wrap\">A 2.5-mile hike in through some of the region&#39;s biggest old-growth redwoods, plus a nature scavenger hunt for the forest&#39;s winter treasures: unique mushrooms, brilliant slugs and delicate moss.</p><p style=\"white-space:pre-wrap\"><strong>&#x1f3e1; A Cozy Cabin, Not a Tent</strong></p><p style=\"white-space:pre-wrap\">Baseboard heat, a potbelly stove, a full kitchen, real beds with mattress pads, running water and actual restrooms. Get deliciously muddy on the trail, then come back to warmth.</p><p style=\"white-space:pre-wrap\"><strong>&#x1f525; Fireside Connection</strong></p><p style=\"white-space:pre-wrap\">Storytelling, board games, real laughter and s&#39;mores by the stove. This is where masks drop and friendships start.</p><p style=\"white-space:pre-wrap\"><strong>&#x1f9d8;‍♀️ Yoga, Art &amp; Journaling</strong></p><p style=\"white-space:pre-wrap\">Sunday-morning yoga with Miranda (25 years of practice, all levels welcome), art supplies, and time to simply sit and listen to the forest.</p><p style=\"white-space:pre-wrap\"><strong>&#x1f37d;️ Meals Without the Work</strong></p><p style=\"white-space:pre-wrap\">A simple vegetarian dinner Saturday and breakfast Sunday, made for you. S&#39;mores kit included, because what&#39;s a cabin retreat without melted chocolate?</p><p style=\"white-space:pre-wrap\"><strong>&#x1faf6;&#x1f3fd; Your Mom Squad Is Waiting</strong></p><p style=\"white-space:pre-wrap\">Come depleted, come energized, come exactly as you are. Solo travelers especially welcome — instant friendships guaranteed.</p><p style=\"white-space:pre-wrap\"><strong><em>Ready to trade your to-do list for moss-covered giants and crackling fires? This is your invitation to remember who you are beneath all the roles you play.</em></strong></p>",
+      "description_html": "<h2 style=\"white-space:pre-wrap\"><strong>Saturday, Jan. 23 — Sunday, Jan. 24, 2027</strong></h2><h2 style=\"white-space:pre-wrap\">Rediscover Your Wild Heart. Connect with Ancient Forest, Fellow Moms and Your Deepest Self</h2><p style=\"white-space:pre-wrap\">Imagine wandering through a cathedral of ancient redwoods draped in emerald moss, then journaling by a crackling fire with women who understand the beautiful exhaustion of motherhood — and sleeping to the sound of (wait for it) QUIET in a cozy cabin.</p><p style=\"white-space:pre-wrap\">January is when the Santa Cruz Mountains come alive. Winter rains turn everything impossibly green: mushrooms push up through the forest floor, banana slugs glide across the trail, and old-growth redwoods up to 12 feet across drip with moss. It's nature's season of deep rest before spring — a reminder that dormancy isn't emptiness; it's gathering strength. Just like you.</p><p style=\"white-space:pre-wrap\">All you need to bring is your sleeping bag and an open heart. We'll handle the rest.</p><h2 style=\"white-space:pre-wrap\">WHAT AWAITS YOU</h2><p style=\"white-space:pre-wrap\"><strong>🌲 Ancient Redwoods in Winter</strong></p><p style=\"white-space:pre-wrap\">A 2.5-mile hike in through some of the region's biggest old-growth redwoods, plus a nature scavenger hunt for the forest's winter treasures: unique mushrooms, brilliant slugs and delicate moss.</p><p style=\"white-space:pre-wrap\"><strong>🏡 A Cozy Cabin, Not a Tent</strong></p><p style=\"white-space:pre-wrap\">Baseboard heat, a potbelly stove, a full kitchen, real beds with mattress pads, running water and actual restrooms. Get deliciously muddy on the trail, then come back to warmth.</p><p style=\"white-space:pre-wrap\"><strong>🔥 Fireside Connection</strong></p><p style=\"white-space:pre-wrap\">Storytelling, board games, real laughter and s'mores by the stove. This is where masks drop and friendships start.</p><p style=\"white-space:pre-wrap\"><strong>🧘‍♀️ Yoga, Art &amp; Journaling</strong></p><p style=\"white-space:pre-wrap\">Sunday-morning yoga with Miranda (25 years of practice, all levels welcome), art supplies, and time to simply sit and listen to the forest.</p><p style=\"white-space:pre-wrap\"><strong>🍽️ Meals Without the Work</strong></p><p style=\"white-space:pre-wrap\">A simple vegetarian dinner Saturday and breakfast Sunday, made for you. S'mores kit included, because what's a cabin retreat without melted chocolate?</p><p style=\"white-space:pre-wrap\"><strong>🫶🏽 Your Mom Squad Is Waiting</strong></p><p style=\"white-space:pre-wrap\">Come depleted, come energized, come exactly as you are. Solo travelers especially welcome — instant friendships guaranteed.</p><p style=\"white-space:pre-wrap\"><strong><em>Ready to trade your to-do list for moss-covered giants and crackling fires? This is your invitation to remember who you are beneath all the roles you play.</em></strong></p>",
       "currency": "USD",
       "variants": [
         {
@@ -575,7 +916,7 @@
           },
           "price": "250.00",
           "on_sale": false,
-          "stock": 1
+          "stock": 0
         },
         {
           "options": {
@@ -616,7 +957,7 @@
           "alt": "Moms' cabin retreat in the Santa Cruz Mountains: a mom roasting a marshmallow by the wood stove, a banana slug, a giant redwood and moms cheering on a ridge"
         }
       ],
-      "updated": "2026-12-08T19:31:33.753000Z"
+      "updated": "2026-12-22T21:00:59.986000Z"
     },
     {
       "title": "MLK Day Redwoods, Banana Slugs & Ocean Rocks",
@@ -627,7 +968,7 @@
         "Easy",
         "All ages"
       ],
-      "description_html": "<p>A 1,700-year-old redwood, banana slugs by the dozen and ancient ocean rocks on an easy MLK Day hike, then lunch at Alice’s Restaurant.</p><p><strong>Monday, January 18, 2027, 10:30 a.m. — 1:00 p.m. • Peninsula</strong></p><p><strong>Kids home for MLK Day?</strong> Join us for a magical winter forest adventure! We'll visit a 1,700-year-old Redwood giant where bears once scratched their backs, explore mystical fog drifting through bright green moss-covered trees, and count banana slugs by the dozens (we found 50+ last time!). After our hike, we'll refuel at the legendary Alice's Restaurant — a Bay Area icon and perfect way to complete our holiday outing.</p><p><strong>🥳 PART OF OUR WINTER BUNDLE: WATERFALLS + REDWOODS 🥳</strong></p><p>Your whole winter season, planned for you and your family — with our signature outings! ❄️</p><p>We have so much FUN on these adventures — they sell out every year — so this season we're capping numbers and prioritizing families who choose the bundle first. <strong>Book both winter day trips in one go, and your family saves at least $20 compared to booking each one separately.</strong></p><p>You can still drop in on just this day trip by booking on this page, but <strong>bundle families get priority booking and guaranteed spots on both dates. Drop-in spots will be limited.</strong></p><p><strong>💦 12/13 — Winter Waterfall Wonderland, Ladybug Love, Leopard-Spotted Banana Slugs + Fungi Hunt (South Bay)</strong></p><p><strong>🐌 1/18 — MLK Day: Banana Slug Bonanza, 1,700-Year-Old Redwood + Ancient Ocean Rocks (Peninsula)</strong></p><p><strong>SIGN UP FOR THE BUNDLE HERE: </strong><a rel=\"noopener\" href=\"https://familyadventuresquad.org/bundles/p/winter-wonders-family-adventure-bundle\"><strong>Winter Bundle: Waterfalls + Redwoods</strong></a></p><p><strong>FOR MLK DAY, HERE'S WHAT TO EXPECT:</strong></p><p>🐌🍄 <strong>BANANA SLUG BONANZA + WINTER WONDERS! </strong>On our last visit, we counted 50+ banana slugs! Plus, discover colorful fungi decorating the trees, vibrant green moss carpeting everything, and misty fog creating that magical winter forest vibe.</p><p>🌲🌳 <strong>ANCIENT REDWOOD GIANT:</strong> We'll visit a 1,700-year-old original-growth Redwood! While most trees were logged in the late 1800s, a few incredible giants remain. Kids can marvel at these towering survivors while parents appreciate the history beneath the canopy.</p><p>🪨🌊 <strong>TAFONI TREASURES — ANCIENT OCEAN ROCKS! </strong>Explore giant sandstone boulders formed when this area was underwater! These unique Tafoni formations are a geological wonder that will spark kids' curiosity and imagination.</p><p>🎨🔍 <strong>Educational Fun for Families: </strong>Nature scavenger hunt with checklist to keep! Plus arts-and-craft activities for the kids with a special treat to take home. Perfect for engaging little learners!</p><p>🍔🥧 <strong>ICONIC ALICE'S RESTAURANT:</strong> After our hike, we'll head to this legendary Bay Area landmark for lunch! A must-visit spot with great food and classic atmosphere.</p><p>🚼🛴 <strong>SUPER FAMILY-FRIENDLY: </strong>Just 2.6 miles with gradual decline, then uphill. Suitable for jogging strollers, wagons and bikes! Perfect for families with little ones.</p><p>🏕️❤️ <strong>Community, Friendship + Support: </strong>Instant playdate for your kiddos! Kids from toddlers to tweens all play together. Reconnect with FAS friends and make new ones! Solo parenting? Forgot snacks? Need wipes? We've got your back!</p><p>📖🗺️ <strong>Explore the Peninsula! </strong>We'll include tips on what to see in this area to make it a full day trip adventure if you'd like!</p><p><strong>Difficulty:</strong> Easy. 2.6 miles with gradual decline then uphill. Suitable for jogging strollers, wagons and bikes. Great for all ages!</p><p><strong>We look forward to welcoming you + your family on the trail!</strong></p>",
+      "description_html": "<p>A 1,700-year-old redwood, banana slugs by the dozen and ancient ocean rocks on an easy MLK Day hike, then lunch at Alice’s Restaurant.</p><p><strong>Monday, January 18, 2027, 10:30 a.m. — 1:00 p.m. • Peninsula</strong></p><p><strong>Kids home for MLK Day?</strong> Join us for a magical winter forest adventure! We'll visit a 1,700-year-old Redwood giant where bears once scratched their backs, explore mystical fog drifting through bright green moss-covered trees, and count banana slugs by the dozens (we found 50+ last time!). After our hike, we'll refuel at the legendary Alice's Restaurant — a Bay Area icon and perfect way to complete our holiday outing.</p><p><strong>🥳 PART OF OUR WINTER BUNDLE: WATERFALLS + REDWOODS 🥳</strong></p><p>Your whole winter season, planned for you and your family — with our signature outings! ❄️</p><p>We have so much FUN on these adventures — they sell out every year — so this season we're capping numbers and prioritizing families who choose the bundle first. <strong>Book both winter day trips in one go, and your family saves at least $20 compared to booking each one separately.</strong></p><p>You can still drop in on just this day trip by booking on this page, but <strong>bundle families get priority booking and guaranteed spots on both dates. Drop-in spots will be limited.</strong></p><p><strong>💦 12/13 — Winter Waterfall Wonderland, Ladybug Love, Leopard-Spotted Banana Slugs + Fungi Hunt (South Bay)</strong></p><p><strong>🐌 1/18 — MLK Day: Banana Slug Bonanza, 1,700-Year-Old Redwood + Ancient Ocean Rocks (Peninsula)</strong></p><p><strong>SIGN UP FOR THE BUNDLE HERE: </strong><a href=\"https://familyadventuresquad.org/bundles/p/winter-wonders-family-adventure-bundle\" rel=\"noopener\"><strong>Winter Bundle: Waterfalls + Redwoods</strong></a></p><p><strong>FOR MLK DAY, HERE'S WHAT TO EXPECT:</strong></p><p>🐌🍄 <strong>BANANA SLUG BONANZA + WINTER WONDERS! </strong>On our last visit, we counted 50+ banana slugs! Plus, discover colorful fungi decorating the trees, vibrant green moss carpeting everything, and misty fog creating that magical winter forest vibe.</p><p>🌲🌳 <strong>ANCIENT REDWOOD GIANT:</strong> We'll visit a 1,700-year-old original-growth Redwood! While most trees were logged in the late 1800s, a few incredible giants remain. Kids can marvel at these towering survivors while parents appreciate the history beneath the canopy.</p><p>🪨🌊 <strong>TAFONI TREASURES — ANCIENT OCEAN ROCKS! </strong>Explore giant sandstone boulders formed when this area was underwater! These unique Tafoni formations are a geological wonder that will spark kids' curiosity and imagination.</p><p>🎨🔍 <strong>Educational Fun for Families: </strong>Nature scavenger hunt with checklist to keep! Plus arts-and-craft activities for the kids with a special treat to take home. Perfect for engaging little learners!</p><p>🍔🥧 <strong>ICONIC ALICE'S RESTAURANT:</strong> After our hike, we'll head to this legendary Bay Area landmark for lunch! A must-visit spot with great food and classic atmosphere.</p><p>🚼🛴 <strong>SUPER FAMILY-FRIENDLY: </strong>Just 2.6 miles with gradual decline, then uphill. Suitable for jogging strollers, wagons and bikes! Perfect for families with little ones.</p><p>🏕️❤️ <strong>Community, Friendship + Support: </strong>Instant playdate for your kiddos! Kids from toddlers to tweens all play together. Reconnect with FAS friends and make new ones! Solo parenting? Forgot snacks? Need wipes? We've got your back!</p><p>📖🗺️ <strong>Explore the Peninsula! </strong>We'll include tips on what to see in this area to make it a full day trip adventure if you'd like!</p><p><strong>Difficulty:</strong> Easy. 2.6 miles with gradual decline then uphill. Suitable for jogging strollers, wagons and bikes. Great for all ages!</p><p><strong>We look forward to welcoming you + your family on the trail!</strong></p>",
       "currency": "USD",
       "variants": [
         {
@@ -1037,7 +1378,7 @@
           "alt": "Collage on the Peninsula: a yellow banana slug, families hiking, a large group waving beneath a giant redwood, and fungi on the forest floor."
         }
       ],
-      "updated": "2026-12-11T19:44:38.698000Z"
+      "updated": "2026-12-22T21:00:35.166000Z"
     },
     {
       "title": "Pinnacles Easter Camping: Bat Caves & Condors",
@@ -1112,6 +1453,845 @@
         }
       ],
       "updated": "2026-11-21T20:06:24.778000Z"
+    },
+    {
+      "title": "Presidents' Day Tree Swings, Bay Views & Duck Pond",
+      "url": "https://familyadventuresquad.org/adventures/p/presidents-day-tree-swings",
+      "tags": [
+        "Mon‚ Feb 15",
+        "Peninsula",
+        "Easy",
+        "All ages"
+      ],
+      "description_html": "<p>Hidden tree swings with a view of the Bay, a pond full of chorusing frogs and an easy oak-woodland hike for Presidents' Day.</p><p><strong>Monday, February 15, 2027, 10:30 a.m. — 1:00 p.m.</strong></p><p><strong>Kids home for Presidents' Day?</strong> Tucked into an off-the-beaten-path park that mostly locals know about is a \"swing\" surprise — several tree swings, with views of San Francisco Bay and the Santa Cruz Mountains as you soar! We'll wander through oaks, eucalyptus and madrones, take turns on the swings, then visit a seasonal pond where a community of very vocal frogs and a few ducks hang out. Don't miss this hidden gem!</p><p><strong>🥳 PART OF OUR EARLY SPRING BUNDLE 🥳</strong></p><p>Your whole early spring season, planned for you and your family — with our signature outings! 🌸</p><p>We have so much FUN on these adventures — they sell out every year — so this season we're capping numbers and prioritizing families who choose the bundle first. <strong>Book all three early spring day trips in one go, and your family saves $30–$45 compared to booking each one separately at early-bird prices, and even more once early bird closes.</strong></p><p>You can still drop in on just this day trip by booking on this page, but <strong>bundle families get priority booking and guaranteed spots on all three dates. Drop-in spots will be limited.</strong></p><p><strong>🌳 2/15 — Presidents' Day: Tree Swings with a Bay View, Frog Chorus + Duck Pond (Peninsula)</strong></p><p><strong>🐣 3/14 — Easter Egg Hunt in a Cypress Tree Tunnel, Stick Forts + Beach Play (Coast)</strong></p><p><strong>🌊 4/11 — Little Yosemite: Waterfalls, Boulders to Slide Down + Creek Beaches (East Bay)</strong></p><p><strong>SIGN UP FOR THE BUNDLE HERE: </strong><a href=\"https://familyadventuresquad.org/bundles/p/spring-family-adventure-bundle\" rel=\"noopener\"><strong>Early Spring Bundle: Tree Swings, Egg Hunt + Little Yosemite</strong></a></p><p><strong>FOR PRESIDENTS' DAY, HERE'S WHAT TO EXPECT:</strong></p><p>🌳 <strong>SWING SURPRISE! </strong>Find the hidden tree swings and take turns swinging with a view of the Bay. Grown-ups, you get a turn too!</p><p>🐸🦆 <strong>FROG CHORUS + DUCK POND: </strong>Winter is frog season! Kids can toss pebbles into the seasonal pond, listen for the frog chorus and spot the ducks. (How full the pond is depends on the winter rains.)</p><p>🎨🔍 <strong>Educational Fun for Families: </strong>An art activity for the kids right by the swings while everyone waits their turn, plus a nature scavenger hunt with a checklist to keep and a special treat to take home.</p><p>🧺 <strong>PICNIC WITH A VIEW: </strong>Bring a lunch and we'll picnic together along the way.</p><p>🏕️❤️ <strong>Community, Friendship + Support: </strong>Instant playdate for your kiddos! Kids from toddlers to tweens all play together. Reconnect with FAS friends and make new ones! Solo parenting? Forgot snacks? Need wipes? We've got your back!</p><p>📖🗺️ <strong>Explore the Peninsula! </strong>We'll include tips on what to see in this area to make it a full day trip adventure if you'd like!</p><p><strong>Difficulty:</strong> Easy. About 2.2 miles with plenty of stops for snacks and lunch. Suitable for jogging strollers, wagons and kids' bikes. Great for all ages!</p><p><strong>We look forward to welcoming you + your family on the trail!</strong></p>",
+      "currency": "USD",
+      "variants": [
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "Up to 2",
+            "Rate": "Early bird (until Feb. 8)"
+          },
+          "price": "74.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "Up to 2",
+            "Rate": "Regular (after Feb. 8)"
+          },
+          "price": "84.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "3",
+            "Rate": "Early bird (until Feb. 8)"
+          },
+          "price": "94.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "3",
+            "Rate": "Regular (after Feb. 8)"
+          },
+          "price": "104.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "4",
+            "Rate": "Early bird (until Feb. 8)"
+          },
+          "price": "114.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "4",
+            "Rate": "Regular (after Feb. 8)"
+          },
+          "price": "124.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "5+",
+            "Rate": "Early bird (until Feb. 8)"
+          },
+          "price": "134.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "5+",
+            "Rate": "Regular (after Feb. 8)"
+          },
+          "price": "144.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "Up to 2",
+            "Rate": "Early bird (until Feb. 8)"
+          },
+          "price": "89.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "Up to 2",
+            "Rate": "Regular (after Feb. 8)"
+          },
+          "price": "99.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "3",
+            "Rate": "Early bird (until Feb. 8)"
+          },
+          "price": "109.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "3",
+            "Rate": "Regular (after Feb. 8)"
+          },
+          "price": "119.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "4",
+            "Rate": "Early bird (until Feb. 8)"
+          },
+          "price": "129.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "4",
+            "Rate": "Regular (after Feb. 8)"
+          },
+          "price": "139.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "5+",
+            "Rate": "Early bird (until Feb. 8)"
+          },
+          "price": "149.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "5+",
+            "Rate": "Regular (after Feb. 8)"
+          },
+          "price": "159.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "Up to 2",
+            "Rate": "Early bird (until Feb. 8)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "Up to 2",
+            "Rate": "Regular (after Feb. 8)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "3",
+            "Rate": "Early bird (until Feb. 8)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "3",
+            "Rate": "Regular (after Feb. 8)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "4",
+            "Rate": "Early bird (until Feb. 8)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "4",
+            "Rate": "Regular (after Feb. 8)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "5+",
+            "Rate": "Early bird (until Feb. 8)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "5+",
+            "Rate": "Regular (after Feb. 8)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        }
+      ],
+      "images": [
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/0dc48e4b-7bee-477d-8b3d-7b11b0488c6e/tree-swings-family-hike-collage.jpg",
+          "alt": "Kids on tree swings over the valley, ducks on a pond, a big orange mushroom and a bay view through eucalyptus in Portola Valley"
+        }
+      ],
+      "updated": "2026-12-24T04:10:25.956000Z"
+    },
+    {
+      "title": "Easter Egg Hunt in Nature's Playground: Tree Tunnel, Stick Forts & Beach",
+      "url": "https://familyadventuresquad.org/adventures/p/easter-egg-hunt-tree-tunnel",
+      "tags": [
+        "Sun‚ Mar 14",
+        "Coast",
+        "Easy",
+        "All ages"
+      ],
+      "description_html": "<p>An Easter egg hunt through a half-mile cypress tree tunnel, with stick forts, giant logs to climb and beach play on the coast near Half Moon Bay.</p><p><strong>Sunday, March 14, 2027, 10:30 a.m. — 1:00 p.m.</strong></p><p><strong>Heads-up: clocks spring forward that morning!</strong> ⏰</p><p>Do you know this coastal preserve? It's a hidden gem that offers a nature's playground for the littles: a tree tunnel, stick forts, stumps and long, long logs to climb on, and the beach to explore for crab shells and more! We might even see a horse or two walking on the beach.</p><p>There are SO many places to hide the treats — this is the perfect spot for it! The sign-up form asks what kinds of treats are suitable for your kids. This is a NON-DENOMINATIONAL Easter egg hunt.</p><p><strong>🥳 PART OF OUR EARLY SPRING BUNDLE 🥳</strong></p><p>Your whole early spring season, planned for you and your family — with our signature outings! 🌸</p><p>We have so much FUN on these adventures — they sell out every year — so this season we're capping numbers and prioritizing families who choose the bundle first. <strong>Book all three early spring day trips in one go, and your family saves $30–$45 compared to booking each one separately at early-bird prices, and even more once early bird closes.</strong></p><p>You can still drop in on just this day trip by booking on this page, but <strong>bundle families get priority booking and guaranteed spots on all three dates. Drop-in spots will be limited.</strong></p><p><strong>🌳 2/15 — Presidents' Day: Tree Swings with a Bay View, Frog Chorus + Duck Pond (Peninsula)</strong></p><p><strong>🐣 3/14 — Easter Egg Hunt in a Cypress Tree Tunnel, Stick Forts + Beach Play (Coast)</strong></p><p><strong>🌊 4/11 — Little Yosemite: Waterfalls, Boulders to Slide Down + Creek Beaches (East Bay)</strong></p><p><strong>SIGN UP FOR THE BUNDLE HERE: </strong><a href=\"https://familyadventuresquad.org/bundles/p/spring-family-adventure-bundle\" rel=\"noopener\"><strong>Early Spring Bundle: Tree Swings, Egg Hunt + Little Yosemite</strong></a></p><p><strong>FOR THE EGG HUNT, HERE'S WHAT TO EXPECT:</strong></p><p>🐣🧺 <strong>EASTER EGG HUNT IN A TREE TUNNEL! </strong>Roam through a nearly half-mile-long tunnel of Monterey cypress while the kids hunt for eggs and play in the stick forts and on the stumps and logs. Every kid goes home with a goodie bag!</p><p>🏖️🐚 <strong>BEACH PLAY: </strong>Relax on the beach, play with your kids on the shore, collect seashells and build sandcastles.</p><p>🐦‍⬛🌸 <strong>CRITTERS + WILDFLOWERS: </strong>Look for the season's first wildflowers, maybe see horses trotting on the beach, watch red-winged blackbirds in the grasslands or a flock of pelicans diving for food in the ocean. Raptors love to winter here, too — bring binoculars if you have them!</p><p>🎨🔍 <strong>Educational Fun for Families: </strong>Nature scavenger hunt with a checklist to keep, plus arts and crafts on the beach.</p><p>🏕️❤️ <strong>Community, Friendship + Support: </strong>Instant playdate for your kiddos! Kids from toddlers to tweens all play together. Reconnect with FAS friends and make new ones! Solo parenting? Forgot snacks? Need wipes? We've got your back!</p><p>📖🗺️ <strong>Explore the Coast! </strong>We'll include tips on what to see in Half Moon Bay — like a stroll down Main Street — to make it a full day trip adventure if you'd like!</p><p><strong>Difficulty:</strong> Easy. About 2.4 miles on a wide trail that's almost entirely flat, except for the stairs down to the beach. Stroller-friendly. Great for all ages!</p><p><strong>We look forward to welcoming you + your family on the trail!</strong></p>",
+      "currency": "USD",
+      "variants": [
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "Up to 2",
+            "Rate": "Early bird (until Mar. 7)"
+          },
+          "price": "74.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "Up to 2",
+            "Rate": "Regular (after Mar. 7)"
+          },
+          "price": "84.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "3",
+            "Rate": "Early bird (until Mar. 7)"
+          },
+          "price": "94.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "3",
+            "Rate": "Regular (after Mar. 7)"
+          },
+          "price": "104.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "4",
+            "Rate": "Early bird (until Mar. 7)"
+          },
+          "price": "114.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "4",
+            "Rate": "Regular (after Mar. 7)"
+          },
+          "price": "124.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "5+",
+            "Rate": "Early bird (until Mar. 7)"
+          },
+          "price": "134.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "5+",
+            "Rate": "Regular (after Mar. 7)"
+          },
+          "price": "144.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "Up to 2",
+            "Rate": "Early bird (until Mar. 7)"
+          },
+          "price": "89.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "Up to 2",
+            "Rate": "Regular (after Mar. 7)"
+          },
+          "price": "99.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "3",
+            "Rate": "Early bird (until Mar. 7)"
+          },
+          "price": "109.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "3",
+            "Rate": "Regular (after Mar. 7)"
+          },
+          "price": "119.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "4",
+            "Rate": "Early bird (until Mar. 7)"
+          },
+          "price": "129.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "4",
+            "Rate": "Regular (after Mar. 7)"
+          },
+          "price": "139.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "5+",
+            "Rate": "Early bird (until Mar. 7)"
+          },
+          "price": "149.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "5+",
+            "Rate": "Regular (after Mar. 7)"
+          },
+          "price": "159.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "Up to 2",
+            "Rate": "Early bird (until Mar. 7)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "Up to 2",
+            "Rate": "Regular (after Mar. 7)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "3",
+            "Rate": "Early bird (until Mar. 7)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "3",
+            "Rate": "Regular (after Mar. 7)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "4",
+            "Rate": "Early bird (until Mar. 7)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "4",
+            "Rate": "Regular (after Mar. 7)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "5+",
+            "Rate": "Early bird (until Mar. 7)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "5+",
+            "Rate": "Regular (after Mar. 7)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        }
+      ],
+      "images": [
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/24df29c3-d939-424e-a1b1-5cc11c4dbffe/easter-egg-hunt-tree-tunnel-collage.jpg",
+          "alt": "Kids climbing a giant fallen cypress, a cypress tree tunnel, kids with egg baskets, pelicans over the ocean and a girl thrilled to find an egg near Half Moon Bay"
+        }
+      ],
+      "updated": "2026-12-23T02:48:49.215000Z"
+    },
+    {
+      "title": "Little Yosemite: Waterfalls, Boulders to Slide Down & Creek Beaches",
+      "url": "https://familyadventuresquad.org/adventures/p/little-yosemite-family-hike",
+      "tags": [
+        "Sun‚ Apr 11",
+        "East Bay",
+        "Easy",
+        "All ages"
+      ],
+      "description_html": "<p>Our annual spring trek to Little Yosemite: waterfalls rushing through a rocky gorge, giant boulders to climb and slide down, and a peaceful creek with \"beaches\" to explore.</p><p><strong>Sunday, April 11, 2027, 10:30 a.m. — 1:00 p.m.</strong></p><p>Little Yosemite is a Bay Area must-see for hikers young and old — and April is the perfect time to go, when the creek is flowing and the hills are green and full of wildflowers. It's one of our most-loved outings every spring!</p><p><strong>🥳 PART OF OUR EARLY SPRING BUNDLE 🥳</strong></p><p>Your whole early spring season, planned for you and your family — with our signature outings! 🌸</p><p>We have so much FUN on these adventures — they sell out every year — so this season we're capping numbers and prioritizing families who choose the bundle first. <strong>Book all three early spring day trips in one go, and your family saves $30–$45 compared to booking each one separately at early-bird prices, and even more once early bird closes.</strong></p><p>You can still drop in on just this day trip by booking on this page, but <strong>bundle families get priority booking and guaranteed spots on all three dates. Drop-in spots will be limited.</strong></p><p><strong>🌳 2/15 — Presidents' Day: Tree Swings with a Bay View, Frog Chorus + Duck Pond (Peninsula)</strong></p><p><strong>🐣 3/14 — Easter Egg Hunt in a Cypress Tree Tunnel, Stick Forts + Beach Play (Coast)</strong></p><p><strong>🌊 4/11 — Little Yosemite: Waterfalls, Boulders to Slide Down + Creek Beaches (East Bay)</strong></p><p><strong>SIGN UP FOR THE BUNDLE HERE: </strong><a href=\"https://familyadventuresquad.org/bundles/p/spring-family-adventure-bundle\" rel=\"noopener\"><strong>Early Spring Bundle: Tree Swings, Egg Hunt + Little Yosemite</strong></a></p><p><strong>AT LITTLE YOSEMITE, HERE'S WHAT TO EXPECT:</strong></p><p>🌊📸 <strong>MAJESTIC WATERFALLS: </strong>Water tumbling over and between huge boulders in a dramatic gorge — the perfect backdrop for family photos!</p><p>🪨 <strong>CLIMB + SLIDE DOWN BOULDERS: </strong>Giant boulders to climb AND slide down (yes, really!), plus tree stumps and logs made for little explorers.</p><p>🏖️🔍 <strong>CREEK \"BEACHES\" + ROCK DETECTIVES: </strong>Explore the sandy \"beaches\" along a peaceful creek and become rock detectives discovering all the cool rocks!</p><p>🐟 <strong>PLEASE NOTE — WE STAY OUT OF THE WATER: </strong>No swimming or wading is allowed at Little Yosemite. The creek is home to a protected fish species, so we enjoy it from the banks and the boulders.</p><p>🦎🌸 <strong>CRITTERS + WILDFLOWERS: </strong>Look for newts, tadpoles, lizards, squirrels, turkey vultures and the cows that graze here, with spring wildflowers all along the trail.</p><p>🎨🔍 <strong>Educational Fun for Families: </strong>Nature scavenger hunt with a checklist to keep! Plus arts-and-craft activities for the kids and a special treat to take home.</p><p>🍦 <strong>ICE CREAM AFTERWARD: </strong>For those who are interested, we'll head out for ice cream after the hike!</p><p>🏕️❤️ <strong>Community, Friendship + Support: </strong>Instant playdate for your kiddos! Kids from toddlers to tweens all play together. Reconnect with FAS friends and make new ones! Solo parenting? Forgot snacks? Need wipes? We've got your back!</p><p>📖🗺️ <strong>Explore the East Bay! </strong>We'll include tips on what to see in this area to make it a full day trip adventure if you'd like!</p><p><strong>Difficulty:</strong> Easy. About 2.4 miles round trip (1.2 miles each way) on a wide, gradual uphill path, with stops for a snack and a picnic lunch by the creek. Strollers can make the trip, though the path is gravelly, so the bigger the wheels the better. Great for all ages!</p><p><strong>We look forward to welcoming you + your family on the trail!</strong></p>",
+      "currency": "USD",
+      "variants": [
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "Up to 2",
+            "Rate": "Early bird (until Apr. 4)"
+          },
+          "price": "74.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "Up to 2",
+            "Rate": "Regular (after Apr. 4)"
+          },
+          "price": "84.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "3",
+            "Rate": "Early bird (until Apr. 4)"
+          },
+          "price": "94.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "3",
+            "Rate": "Regular (after Apr. 4)"
+          },
+          "price": "104.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "4",
+            "Rate": "Early bird (until Apr. 4)"
+          },
+          "price": "114.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "4",
+            "Rate": "Regular (after Apr. 4)"
+          },
+          "price": "124.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "5+",
+            "Rate": "Early bird (until Apr. 4)"
+          },
+          "price": "134.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Single-income family",
+            "Children": "5+",
+            "Rate": "Regular (after Apr. 4)"
+          },
+          "price": "144.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "Up to 2",
+            "Rate": "Early bird (until Apr. 4)"
+          },
+          "price": "89.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "Up to 2",
+            "Rate": "Regular (after Apr. 4)"
+          },
+          "price": "99.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "3",
+            "Rate": "Early bird (until Apr. 4)"
+          },
+          "price": "109.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "3",
+            "Rate": "Regular (after Apr. 4)"
+          },
+          "price": "119.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "4",
+            "Rate": "Early bird (until Apr. 4)"
+          },
+          "price": "129.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "4",
+            "Rate": "Regular (after Apr. 4)"
+          },
+          "price": "139.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "5+",
+            "Rate": "Early bird (until Apr. 4)"
+          },
+          "price": "149.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Dual-income family",
+            "Children": "5+",
+            "Rate": "Regular (after Apr. 4)"
+          },
+          "price": "159.00",
+          "on_sale": false,
+          "stock": 8
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "Up to 2",
+            "Rate": "Early bird (until Apr. 4)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "Up to 2",
+            "Rate": "Regular (after Apr. 4)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "3",
+            "Rate": "Early bird (until Apr. 4)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "3",
+            "Rate": "Regular (after Apr. 4)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "4",
+            "Rate": "Early bird (until Apr. 4)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "4",
+            "Rate": "Regular (after Apr. 4)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "5+",
+            "Rate": "Early bird (until Apr. 4)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        },
+        {
+          "options": {
+            "Household": "Every 10th spot (free)",
+            "Children": "5+",
+            "Rate": "Regular (after Apr. 4)"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "unlimited": true
+        }
+      ],
+      "images": [
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/beb4ed40-bc6c-4a38-b841-4b496d34e4fc/little-yosemite-family-hike-collage.jpg",
+          "alt": "A waterfall between boulders, kids on a big rock, a tadpole, a mom and daughter cheering and kids picnicking at Little Yosemite in Sunol"
+        }
+      ],
+      "updated": "2026-12-23T02:48:22.324000Z"
+    },
+    {
+      "title": "Moo-ve Over! Cows, Redwoods & Meadows: Free Family Adventure",
+      "url": "https://familyadventuresquad.org/adventures/p/santa-cruz-mountains-family-hike",
+      "tags": [
+        "Sun‚ Jan 31",
+        "Peninsula",
+        "Easy",
+        "All ages",
+        "Free"
+      ],
+      "description_html": "<p>Want to try out one of our fun hikes? Come to our free community event at this hidden gem tucked in the Santa Cruz Mountains! This newer trail opened in recent years and is such a perfect little adventure with open rolling meadows, cow pastures, redwoods and more. </p><p><strong>Sunday, January 31, 2027, 10:00 a.m. — 12:00 p.m.</strong></p><p><strong>🎉 FREE COMMUNITY EVENT!</strong> There's no cost to join, but it's limited to 12 families, so please sign up on this page to save your family's place. Each family spot covers up to 3 kids. Bringing more? Message us before signing up.</p><p><strong>HERE'S WHAT TO EXPECT:</strong></p><p>🐄 <strong>COW SIGHTINGS: </strong>We'll be going right through the cow pastures, where we can see the cows grazing!</p><p>🌲 <strong>REDWOOD FOREST:</strong> The middle of the hike goes right through a redwood forest. The soft forest floor, teeming with redwood needles and tiny cones, is perfect for running through the woods!</p><p>🌸☀️ <strong>BEAUTIFUL OPEN MEADOW WITH VIEWS!</strong> Toward the end we'll stop in a lovely meadow with a grassy expanse and views. The kids will love running through it and finding wildflowers (if we're lucky)!</p><p>🎨🔍 <strong>Educational Fun for Families: </strong>Nature scavenger hunt with a checklist to keep! Plus arts-and-craft activities for the kids and a special treat to take home.</p><p>🍔🥧 <strong>ICONIC ALICE'S RESTAURANT:</strong> After our hike, we'll head to this legendary Bay Area landmark for lunch! A must-visit spot with great food and classic atmosphere. Completely optional, but join if you're free!</p><p>🏕️❤️ <strong>Community, Friendship + Support: </strong>Instant playdate for your kiddos! Kids from toddlers to tweens all play together. Reconnect with FAS friends and make new ones! Solo parenting? Forgot snacks? Need wipes? We've got your back!</p><p>📖🗺️ <strong>Explore the Peninsula! </strong>We'll include tips on what to see in this area to make it a full day trip adventure if you'd like!</p><p><strong>Difficulty:</strong> Easy. 1.2 miles round trip. Stroller-friendly. Restrooms at the trailhead. Great for all ages! While the trail is dog-friendly, we're asking participants not to bring their dogs.</p><p><strong>To get an idea of drive time, map to here</strong> (this is not the meeting point; we share that after you sign up): <a href=\"https://maps.app.goo.gl/mSiJM7rkJ1DQUz5v8\" rel=\"noopener\">Alice's Restaurant (approximate area)</a></p><p><strong>We look forward to welcoming you + your family on the trail! </strong></p>",
+      "currency": "USD",
+      "variants": [
+        {
+          "options": {
+            "Household": "Family spot",
+            "Children": "Up to 3 kids",
+            "Rate": "Free"
+          },
+          "price": "0.00",
+          "on_sale": false,
+          "stock": 11
+        }
+      ],
+      "images": [
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/87f9652e-9b21-4e4f-b975-e94365f7980b/20260307_102859.jpg",
+          "alt": "20260307_102859.jpg"
+        },
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/825bc0aa-a274-4f26-bad9-f8ccd569f571/A7534ADB-A336-4051-AC7D-DEBB08EDFFF8.HEIC.jpeg",
+          "alt": "A7534ADB-A336-4051-AC7D-DEBB08EDFFF8.HEIC.jpeg"
+        },
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/95b34738-ecdb-42c1-8a09-024c9bf3d873/A173500E-4378-4C41-BFBE-003C82A20C66.HEIC.jpeg",
+          "alt": "A173500E-4378-4C41-BFBE-003C82A20C66.HEIC.jpeg"
+        },
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/e941a1a2-3263-49ae-9f3a-d946891f7457/B041FF49-D69E-4A0D-B474-562A4CD506ED.HEIC.jpeg",
+          "alt": "B041FF49-D69E-4A0D-B474-562A4CD506ED.HEIC.jpeg"
+        },
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/68791833-ba85-4fcf-9e5b-1065df16e2f1/tempImageCqvjwi.gif",
+          "alt": "tempImageCqvjwi.gif"
+        },
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/f10ffdf3-62d7-4ef9-80f9-795efbd126b1/IMG_1630.jpeg",
+          "alt": "IMG_1630.jpeg"
+        },
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/8eaacd73-edca-42c7-8488-3347393d8eac/IMG_1633.jpeg",
+          "alt": "IMG_1633.jpeg"
+        }
+      ],
+      "updated": "2026-12-23T02:45:39.964000Z"
     }
   ]
 }
