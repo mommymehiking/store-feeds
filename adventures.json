@@ -714,7 +714,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -725,7 +725,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -736,7 +736,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -747,7 +747,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -758,7 +758,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -769,7 +769,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -780,7 +780,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -791,7 +791,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -802,7 +802,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -813,7 +813,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -824,7 +824,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -835,7 +835,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -846,7 +846,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -857,7 +857,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -868,7 +868,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         },
         {
           "options": {
@@ -879,7 +879,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "unlimited": true
+          "stock": 0
         }
       ],
       "images": [
@@ -2258,7 +2258,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "stock": 11
+          "stock": 10
         }
       ],
       "images": [
