@@ -384,7 +384,7 @@
           },
           "price": "100.00",
           "on_sale": false,
-          "stock": 24
+          "stock": 0
         },
         {
           "options": {
@@ -395,7 +395,7 @@
           },
           "price": "150.00",
           "on_sale": false,
-          "stock": 26
+          "stock": 0
         },
         {
           "options": {
@@ -428,7 +428,7 @@
           },
           "price": "110.00",
           "on_sale": false,
-          "stock": 27
+          "stock": 0
         },
         {
           "options": {
@@ -439,7 +439,7 @@
           },
           "price": "160.00",
           "on_sale": false,
-          "stock": 27
+          "stock": 0
         },
         {
           "options": {
@@ -472,7 +472,7 @@
           },
           "price": "120.00",
           "on_sale": false,
-          "stock": 27
+          "stock": 0
         },
         {
           "options": {
@@ -483,7 +483,7 @@
           },
           "price": "170.00",
           "on_sale": false,
-          "stock": 27
+          "stock": 0
         },
         {
           "options": {
@@ -516,7 +516,7 @@
           },
           "price": "130.00",
           "on_sale": false,
-          "stock": 27
+          "stock": 0
         },
         {
           "options": {
@@ -527,7 +527,7 @@
           },
           "price": "180.00",
           "on_sale": false,
-          "stock": 27
+          "stock": 0
         },
         {
           "options": {
@@ -560,7 +560,7 @@
           },
           "price": "120.00",
           "on_sale": false,
-          "stock": 25
+          "stock": 0
         },
         {
           "options": {
@@ -571,7 +571,7 @@
           },
           "price": "170.00",
           "on_sale": false,
-          "stock": 27
+          "stock": 0
         },
         {
           "options": {
@@ -604,7 +604,7 @@
           },
           "price": "130.00",
           "on_sale": false,
-          "stock": 27
+          "stock": 0
         },
         {
           "options": {
@@ -615,7 +615,7 @@
           },
           "price": "180.00",
           "on_sale": false,
-          "stock": 27
+          "stock": 0
         },
         {
           "options": {
@@ -648,7 +648,7 @@
           },
           "price": "140.00",
           "on_sale": false,
-          "stock": 27
+          "stock": 0
         },
         {
           "options": {
@@ -659,7 +659,7 @@
           },
           "price": "190.00",
           "on_sale": false,
-          "stock": 27
+          "stock": 0
         },
         {
           "options": {
@@ -692,7 +692,7 @@
           },
           "price": "150.00",
           "on_sale": false,
-          "stock": 27
+          "stock": 0
         },
         {
           "options": {
@@ -703,7 +703,7 @@
           },
           "price": "200.00",
           "on_sale": false,
-          "stock": 27
+          "stock": 0
         },
         {
           "options": {
@@ -2247,7 +2247,7 @@
         "All ages",
         "Free"
       ],
-      "description_html": "<p>Want to try out one of our fun hikes? Come to our free community event at this hidden gem tucked in the Santa Cruz Mountains! This newer trail opened in recent years and is such a perfect little adventure with open rolling meadows, cow pastures, redwoods and more. </p><p><strong>Sunday, January 31, 2027, 10:00 a.m. — 12:00 p.m.</strong></p><p><strong>🎉 FREE COMMUNITY EVENT!</strong> There's no cost to join, but it's limited to 12 families, so please sign up on this page to save your family's place. Each family spot covers up to 3 kids. Bringing more? Message us before signing up.</p><p><strong>HERE'S WHAT TO EXPECT:</strong></p><p>🐄 <strong>COW SIGHTINGS: </strong>We'll be going right through the cow pastures, where we can see the cows grazing!</p><p>🌲 <strong>REDWOOD FOREST:</strong> The middle of the hike goes right through a redwood forest. The soft forest floor, teeming with redwood needles and tiny cones, is perfect for running through the woods!</p><p>🌸☀️ <strong>BEAUTIFUL OPEN MEADOW WITH VIEWS!</strong> Toward the end we'll stop in a lovely meadow with a grassy expanse and views. The kids will love running through it and finding wildflowers (if we're lucky)!</p><p>🎨🔍 <strong>Educational Fun for Families: </strong>Nature scavenger hunt with a checklist to keep! Plus arts-and-craft activities for the kids and a special treat to take home.</p><p>🍔🥧 <strong>ICONIC ALICE'S RESTAURANT:</strong> After our hike, we'll head to this legendary Bay Area landmark for lunch! A must-visit spot with great food and classic atmosphere. Completely optional, but join if you're free!</p><p>🏕️❤️ <strong>Community, Friendship + Support: </strong>Instant playdate for your kiddos! Kids from toddlers to tweens all play together. Reconnect with FAS friends and make new ones! Solo parenting? Forgot snacks? Need wipes? We've got your back!</p><p>📖🗺️ <strong>Explore the Peninsula! </strong>We'll include tips on what to see in this area to make it a full day trip adventure if you'd like!</p><p><strong>Difficulty:</strong> Easy. 1.2 miles round trip. Stroller-friendly. Restrooms at the trailhead. Great for all ages! While the trail is dog-friendly, we're asking participants not to bring their dogs.</p><p><strong>To get an idea of drive time, map to here</strong> (this is not the meeting point; we share that after you sign up): <a href=\"https://maps.app.goo.gl/mSiJM7rkJ1DQUz5v8\" rel=\"noopener\">Alice's Restaurant (approximate area)</a></p><p><strong>We look forward to welcoming you + your family on the trail! </strong></p>",
+      "description_html": "<p style=\"white-space:pre-wrap\">Want to try out one of our fun hikes? Come to our free community event at this hidden gem tucked in the Santa Cruz Mountains! This newer trail opened in recent years and is such a perfect little adventure with open rolling meadows, cow pastures, redwoods and more. </p><p style=\"white-space:pre-wrap\"><strong>Sunday, January 31, 2027, 10:00 a.m. — 12:00 p.m.</strong></p><p style=\"white-space:pre-wrap\">&#x1f389; <strong>FREE TRIAL HIKE FOR NEW FAMILIES!</strong> Curious about Family Adventure Squad? Come meet us, try a hike and see if we&#39;re a good fit for your family before joining our paid outings and seasonal programs. It&#39;s limited to 12 families, so please sign up on this page to save your spot. Each family spot covers up to 3 kids. Bringing more? Message us before signing up.</p><p style=\"white-space:pre-wrap\"><strong>HERE&#39;S WHAT TO EXPECT:</strong></p><p style=\"white-space:pre-wrap\">&#x1f404; <strong>COW SIGHTINGS: </strong>We&#39;ll be going right through the cow pastures, where we can see the cows grazing!</p><p style=\"white-space:pre-wrap\">&#x1f332; <strong>REDWOOD FOREST:</strong> The middle of the hike goes right through a redwood forest. The soft forest floor, teeming with redwood needles and tiny cones, is perfect for running through the woods!</p><p style=\"white-space:pre-wrap\">&#x1f338;☀️ <strong>BEAUTIFUL OPEN MEADOW WITH VIEWS!</strong> Toward the end we&#39;ll stop in a lovely meadow with a grassy expanse and views. The kids will love running through it and finding wildflowers (if we&#39;re lucky)!</p><p style=\"white-space:pre-wrap\">&#x1f3a8;&#x1f50d; <strong>Educational Fun for Families: </strong>Nature scavenger hunt with a checklist to keep! Plus arts-and-craft activities for the kids and an educational treat to take home, like a carabiner compass or kids&#39; binoculars.</p><p style=\"white-space:pre-wrap\">&#x1f354;&#x1f967; <strong>ICONIC ALICE&#39;S RESTAURANT:</strong> After our hike, we&#39;ll head to this legendary Bay Area landmark for lunch! A must-visit spot with great food and classic atmosphere. Completely optional, but join if you&#39;re free!</p><p style=\"white-space:pre-wrap\">&#x1f3d5;️❤️ <strong>Community, Friendship &#43; Support: </strong>Instant playdate for your kiddos! Kids from toddlers to tweens all play together. Reconnect with FAS friends and make new ones! Solo parenting? Forgot snacks? Need wipes? We&#39;ve got your back!</p><p style=\"white-space:pre-wrap\">&#x1f4d6;&#x1f5fa;️ <strong>Explore the Peninsula! </strong>We&#39;ll include tips on what to see in this area to make it a full day trip adventure if you&#39;d like!</p><p style=\"white-space:pre-wrap\"><strong>Difficulty:</strong> Easy. 1.2 miles round trip. Stroller-friendly. Restrooms at the trailhead. Great for all ages! While the trail is dog-friendly, we&#39;re asking participants not to bring their dogs.</p><p style=\"white-space:pre-wrap\"><strong>To get an idea of drive time, map to here</strong> (this is not the meeting point; we share that after you sign up): <a href=\"https://maps.app.goo.gl/mSiJM7rkJ1DQUz5v8\" rel=\"nofollow\">Alice&#39;s Restaurant (approximate area)</a></p><p style=\"white-space:pre-wrap\"><strong>We look forward to welcoming you &#43; your family on the trail! </strong></p>",
       "currency": "USD",
       "variants": [
         {
@@ -2258,7 +2258,7 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "stock": 8
+          "stock": 5
         }
       ],
       "images": [
@@ -2291,7 +2291,7 @@
           "alt": "IMG_1633.jpeg"
         }
       ],
-      "updated": "2026-12-23T02:45:39.964000Z"
+      "updated": "2026-12-29T02:13:28.470000Z"
     }
   ]
 }
