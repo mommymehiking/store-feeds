@@ -1,0 +1,27 @@
+{
+ "awards": [
+  {
+   "name": "Best FREE Outdoors Event in January",
+   "awarded_by": "Mommy Poppins",
+   "awarded_on": "2026-12-26",
+   "trip": "Moo-ve Over! Cows, Redwoods & Meadows: Free Family Adventure",
+   "url": "https://mommypoppins.com/san-francisco-bay-area-kids/free-activities/best-free-things-to-do-in-san-francisco-with-kids"
+  }
+ ],
+ "accreditations": [
+  {
+   "place": "Pinnacles National Park",
+   "granted_by": "National Park Service",
+   "covers": "Guided day hikes on any designated park trail",
+   "valid_until": "2028-12-31",
+   "url": null
+  },
+  {
+   "place": "Yosemite National Park",
+   "granted_by": "National Park Service",
+   "covers": "Hiking and backpacking guide",
+   "valid_until": null,
+   "url": "https://www.nps.gov/yose/planyourvisit/authorizedguides.htm"
+  }
+ ]
+}
