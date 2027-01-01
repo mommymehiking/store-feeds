@@ -9,328 +9,88 @@
         "Easy",
         "All ages"
       ],
-      "description_html": "<p>Pigs, cows, goats and muddy puddles. A South Bay farm brimming with animals in the winter, with a creek to splash in.</p><p>Sunday, January 10, 2027, 10:30 a.m. — 12:30 p.m.</p><ul data-rte-list=\"default\"><li><p>Sun, Jan 10</p></li><li><p>10:30 am to 12:30 pm</p></li><li><p>South Bay</p></li><li><p>All ages</p></li><li><p>Easy</p></li><li><p>1 mile</p></li></ul><h3>What the kids will do</h3><ul data-rte-list=\"default\"><li><p>Say hi to pigs, cows, sheep and goats</p></li><li><p>Splash in the creek and run across the bridges</p></li><li><p>Hunt for banana slugs and giant fungi</p></li><li><p>Crawl through the tunnel in the kids’ garden</p></li></ul><h3>Included</h3><ul data-rte-list=\"default\"><li><p>Guided walk and scavenger hunt</p></li><li><p>A treat and coloring for each child</p></li><li><p>Parking and the entrance fee</p></li><li><p>Digital guide and packing checklist</p></li><li><p>First-aid kit</p></li></ul><h3>Not included</h3><ul data-rte-list=\"default\"><li><p>Food</p></li></ul><h3>Bring</h3><ul data-rte-list=\"default\"><li><p>Rain boots and spare clothes</p></li><li><p>Lunch, snacks and water</p></li></ul><h3>After you book</h3><ol data-rte-list=\"default\"><li><p><strong>Check your email</strong><br />It has the meeting point, parking notes and packing list.</p></li><li><p><strong>Join the WhatsApp group</strong><br />Weather calls and last-minute news go there.</p></li><li><p><strong>Meet us there</strong><br />Your guide has the rest.</p></li></ol><h3>Before you book</h3><p>If your plans change, you can move your payment to another trip once, within three months. Bookings aren’t refundable.</p><h3>Booking box</h3><ul data-rte-list=\"default\"><li><p>Single-income: Single-income means only one parent earns a paycheck.</p></li><li><p>Free spot button: For lower-income families</p></li><li><p>Free spot: Free spots are for lower-income families only. It’s on the honor system, so we don’t ask for proof of income. More families ask than we can welcome, so a spot isn’t guaranteed. Send your request, with nothing to pay now, and we’ll let you know.</p></li><li><p>Use a credit button: For a payment moved from another trip</p></li><li><p>Use a credit: Choose this only if we agreed to move your payment from another trip. There’s nothing to pay now. Not arranged yet? <a href=\"mailto:miranda@familyadventuresquad.org\" rel=\"noopener\">Email Miranda</a> first.</p></li></ul>",
+      "description_html": "<p>Feed your kids’ curiosity: pigs, goats, muddy puddles and a creek to splash in, all in one easy mile.</p><p>Sunday, January 10, 2027, 10:30 a.m. — 12:30 p.m.</p><ul data-rte-list=\"default\"><li><p>Sun, Jan 10</p></li><li><p>10:30 am to 12:30 pm</p></li><li><p>South Bay</p></li><li><p>All ages</p></li><li><p>Easy</p></li><li><p>1 mile</p></li></ul><h3>What the kids will do</h3><ul data-rte-list=\"default\"><li><p>Say hi to pigs, cows, sheep and goats</p></li><li><p>Splash in the creek and run across the bridges</p></li><li><p>Hunt for banana slugs and giant fungi</p></li><li><p>Crawl through the tunnel in the kids’ garden</p></li></ul><h3>Included</h3><ul data-rte-list=\"default\"><li><p>Guided walk and scavenger hunt</p></li><li><p>A treat and coloring for each child</p></li><li><p>Parking and the entrance fee</p></li><li><p>Digital guide and packing checklist</p></li><li><p>First-aid kit</p></li></ul><h3>Not included</h3><ul data-rte-list=\"default\"><li><p>Food</p></li></ul><h3>Bring</h3><ul data-rte-list=\"default\"><li><p>Rain boots and spare clothes</p></li><li><p>Lunch, snacks and water</p></li></ul><h3>After you book</h3><ol data-rte-list=\"default\"><li><p><strong>Check your email</strong><br />It has the meeting point, parking notes and packing list.</p></li><li><p><strong>Join the WhatsApp group</strong><br />Weather calls and last-minute news go there.</p></li><li><p><strong>Meet us there</strong><br />Your guide has the rest.</p></li></ol><h3>Before you book</h3><p>Plans change with kids. You can move your booking to another trip once, within three months. We don’t give refunds.</p><h3>Booking box</h3><ul data-rte-list=\"default\"><li><p>Early bird: until January 3</p></li><li><p>Single-income: Single-income means only one parent earns a paycheck.</p></li><li><p>Free spot button: For lower-income families</p></li><li><p>Free spot: Free spots are for lower-income families only. It’s on the honor system, we don’t ask for proof of income. There is more interest than we can accommodate, so free spots aren’t guaranteed. Send your request, with nothing to pay, and we’ll contact you if we can welcome your family.</p></li><li><p>Credit: Credit from an earlier trip? Book as usual and enter your code at checkout. No code yet? <a href=\"https://familyadventuresquad.org/contact-us\" rel=\"noopener\">Contact us</a>.</p></li></ul>",
       "currency": "USD",
       "variants": [
         {
           "options": {
             "Household": "Single-income family",
-            "Children": "Up to 2",
-            "Rate": "Early bird (until Jan. 3)"
-          },
-          "price": "74.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "Up to 2",
-            "Rate": "Regular (after Jan. 3)"
+            "Children": "Up to 2"
           },
           "price": "84.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "74.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Single-income family",
-            "Children": "3",
-            "Rate": "Early bird (until Jan. 3)"
-          },
-          "price": "94.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "3",
-            "Rate": "Regular (after Jan. 3)"
+            "Children": "3"
           },
           "price": "104.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "94.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Single-income family",
-            "Children": "4",
-            "Rate": "Early bird (until Jan. 3)"
-          },
-          "price": "114.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "4",
-            "Rate": "Regular (after Jan. 3)"
+            "Children": "4"
           },
           "price": "124.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "114.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Single-income family",
-            "Children": "5+",
-            "Rate": "Early bird (until Jan. 3)"
-          },
-          "price": "134.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "5+",
-            "Rate": "Regular (after Jan. 3)"
+            "Children": "5+"
           },
           "price": "144.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "134.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
-            "Children": "Up to 2",
-            "Rate": "Early bird (until Jan. 3)"
-          },
-          "price": "89.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "Up to 2",
-            "Rate": "Regular (after Jan. 3)"
+            "Children": "Up to 2"
           },
           "price": "99.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "89.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
-            "Children": "3",
-            "Rate": "Early bird (until Jan. 3)"
-          },
-          "price": "109.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "3",
-            "Rate": "Regular (after Jan. 3)"
+            "Children": "3"
           },
           "price": "119.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "109.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
-            "Children": "4",
-            "Rate": "Early bird (until Jan. 3)"
-          },
-          "price": "129.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "4",
-            "Rate": "Regular (after Jan. 3)"
+            "Children": "4"
           },
           "price": "139.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "129.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
-            "Children": "5+",
-            "Rate": "Early bird (until Jan. 3)"
-          },
-          "price": "149.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "5+",
-            "Rate": "Regular (after Jan. 3)"
+            "Children": "5+"
           },
           "price": "159.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "149.00",
           "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "Up to 2",
-            "Rate": "Early bird (until Jan. 3)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "Up to 2",
-            "Rate": "Regular (after Jan. 3)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "3",
-            "Rate": "Early bird (until Jan. 3)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "3",
-            "Rate": "Regular (after Jan. 3)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "4",
-            "Rate": "Early bird (until Jan. 3)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "4",
-            "Rate": "Regular (after Jan. 3)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "5+",
-            "Rate": "Early bird (until Jan. 3)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "5+",
-            "Rate": "Regular (after Jan. 3)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "One-time credit transfer",
-            "Children": "Up to 2",
-            "Rate": "Early bird (until Jan. 3)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "One-time credit transfer",
-            "Children": "Up to 2",
-            "Rate": "Regular (after Jan. 3)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "One-time credit transfer",
-            "Children": "3",
-            "Rate": "Early bird (until Jan. 3)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "One-time credit transfer",
-            "Children": "3",
-            "Rate": "Regular (after Jan. 3)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "One-time credit transfer",
-            "Children": "4",
-            "Rate": "Early bird (until Jan. 3)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "One-time credit transfer",
-            "Children": "4",
-            "Rate": "Regular (after Jan. 3)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "One-time credit transfer",
-            "Children": "5+",
-            "Rate": "Early bird (until Jan. 3)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "One-time credit transfer",
-            "Children": "5+",
-            "Rate": "Regular (after Jan. 3)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
         }
       ],
       "images": [
@@ -355,7 +115,7 @@
           "alt": "A shallow creek running between ferns and mossy trees"
         }
       ],
-      "updated": "2026-12-31T04:23:54.687000Z"
+      "updated": "2026-12-31T20:23:43.222000Z"
     },
     {
       "title": "MLK Day redwoods, banana slugs and ocean rocks",
@@ -366,408 +126,108 @@
         "Easy",
         "All ages"
       ],
-      "description_html": "<p>A 1,700-year-old tree and a slug count. We counted more than 50 banana slugs last time. Can your kids beat that?</p><p>Monday, January 18, 2027, 10:30 a.m. — 1:00 p.m.</p><ul data-rte-list=\"default\"><li><p>Mon, Jan 18</p></li><li><p>10:30 am to 1 pm</p></li><li><p>Peninsula</p></li><li><p>All ages</p></li><li><p>Easy</p></li><li><p>2.6 miles</p></li></ul><h3>What the kids will do</h3><ul data-rte-list=\"default\"><li><p>Stand under a 1,700-year-old redwood</p></li><li><p>Count banana slugs and spot bright fungi</p></li><li><p>Explore sandstone boulders that were once under the sea</p></li><li><p>Finish a scavenger hunt and take home a craft</p></li></ul><h3>Included</h3><ul data-rte-list=\"default\"><li><p>Guided walk and scavenger hunt</p></li><li><p>Craft and a treat for each child</p></li><li><p>Digital guide and packing checklist</p></li><li><p>First-aid kit</p></li></ul><h3>Not included</h3><ul data-rte-list=\"default\"><li><p>Food. Many of us have lunch at Alice’s Restaurant afterward</p></li></ul><h3>Bring</h3><ul data-rte-list=\"default\"><li><p>Layers and shoes with good tread</p></li><li><p>Snacks and water</p></li></ul><h3>After you book</h3><ol data-rte-list=\"default\"><li><p><strong>Check your email</strong><br />It has the meeting point, parking notes and packing list.</p></li><li><p><strong>Join the WhatsApp group</strong><br />Weather calls and last-minute news go there.</p></li><li><p><strong>Meet us there</strong><br />Your guide has the rest.</p></li></ol><h3>Before you book</h3><p>If your plans change, you can move your payment to another trip once, within three months. Bookings aren’t refundable.</p><h3>Booking box</h3><ul data-rte-list=\"default\"><li><p>Single-income: Single-income means only one parent earns a paycheck.</p></li><li><p>Free spot button: For lower-income families</p></li><li><p>Free spot: Free spots are for lower-income families only. It’s on the honor system, so we don’t ask for proof of income. More families ask than we can welcome, so a spot isn’t guaranteed. Send your request, with nothing to pay now, and we’ll let you know.</p></li><li><p>Use a credit button: For a payment moved from another trip</p></li><li><p>Use a credit: Choose this only if we agreed to move your payment from another trip. There’s nothing to pay now. Not arranged yet? <a href=\"mailto:miranda@familyadventuresquad.org\" rel=\"noopener\">Email Miranda</a> first.</p></li></ul>",
+      "description_html": "<p>A 1,700-year-old tree and a slug count. We counted more than 50 banana slugs last time. Can your kids beat that?</p><p>Monday, January 18, 2027, 10:30 a.m. — 1:00 p.m.</p><ul data-rte-list=\"default\"><li><p>Mon, Jan 18</p></li><li><p>10:30 am to 1 pm</p></li><li><p>Peninsula</p></li><li><p>All ages</p></li><li><p>Easy</p></li><li><p>2.6 miles</p></li></ul><h3>What the kids will do</h3><ul data-rte-list=\"default\"><li><p>Stand under a 1,700-year-old redwood</p></li><li><p>Count banana slugs and spot bright fungi</p></li><li><p>Explore sandstone boulders that were once under the sea</p></li><li><p>Finish a scavenger hunt and take home a craft</p></li></ul><h3>Included</h3><ul data-rte-list=\"default\"><li><p>Guided walk and scavenger hunt</p></li><li><p>Craft and a treat for each child</p></li><li><p>Digital guide and packing checklist</p></li><li><p>First-aid kit</p></li></ul><h3>Not included</h3><ul data-rte-list=\"default\"><li><p>Food. Many of us have lunch at Alice’s Restaurant afterward</p></li></ul><h3>Bring</h3><ul data-rte-list=\"default\"><li><p>Layers and shoes with good tread</p></li><li><p>Snacks and water</p></li></ul><h3>After you book</h3><ol data-rte-list=\"default\"><li><p><strong>Check your email</strong><br />It has the meeting point, parking notes and packing list.</p></li><li><p><strong>Join the WhatsApp group</strong><br />Weather calls and last-minute news go there.</p></li><li><p><strong>Meet us there</strong><br />Your guide has the rest.</p></li></ol><h3>Before you book</h3><p>Plans change with kids. You can move your booking to another trip once, within three months. We don’t give refunds.</p><h3>Booking box</h3><ul data-rte-list=\"default\"><li><p>Early bird: until January 11</p></li><li><p>Single-income: Single-income means only one parent earns a paycheck.</p></li><li><p>Free spot button: For lower-income families</p></li><li><p>Free spot: Free spots are for lower-income families only. It’s on the honor system, we don’t ask for proof of income. There is more interest than we can accommodate, so free spots aren’t guaranteed. Send your request, with nothing to pay, and we’ll contact you if we can welcome your family.</p></li><li><p>Credit: Credit from an earlier trip? Book as usual and enter your code at checkout. No code yet? <a href=\"https://familyadventuresquad.org/contact-us\" rel=\"noopener\">Contact us</a>.</p></li></ul>",
       "currency": "USD",
       "variants": [
         {
           "options": {
             "Household": "Single-income family",
-            "Children": "1",
-            "Rate": "Early bird (until Jan. 11)"
+            "Children": "1"
           },
-          "price": "64.00",
-          "on_sale": false,
+          "price": "74.00",
+          "on_sale": true,
+          "sale_price": "64.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Single-income family",
-            "Children": "1",
-            "Rate": "Regular (after Jan. 11)"
+            "Children": "2"
           },
-          "price": "74.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "2",
-            "Rate": "Early bird (until Jan. 11)"
-          },
-          "price": "74.00",
-          "on_sale": false,
+          "price": "84.00",
+          "on_sale": true,
+          "sale_price": "74.00",
           "stock": 7
         },
         {
           "options": {
             "Household": "Single-income family",
-            "Children": "2",
-            "Rate": "Regular (after Jan. 11)"
-          },
-          "price": "84.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "3",
-            "Rate": "Early bird (until Jan. 11)"
-          },
-          "price": "84.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "3",
-            "Rate": "Regular (after Jan. 11)"
+            "Children": "3"
           },
           "price": "94.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "84.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Single-income family",
-            "Children": "4",
-            "Rate": "Early bird (until Jan. 11)"
-          },
-          "price": "94.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "4",
-            "Rate": "Regular (after Jan. 11)"
+            "Children": "4"
           },
           "price": "104.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "94.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Single-income family",
-            "Children": "5+",
-            "Rate": "Early bird (until Jan. 11)"
-          },
-          "price": "104.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "5+",
-            "Rate": "Regular (after Jan. 11)"
+            "Children": "5+"
           },
           "price": "114.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "104.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
-            "Children": "1",
-            "Rate": "Early bird (until Jan. 11)"
+            "Children": "1"
           },
-          "price": "74.00",
-          "on_sale": false,
+          "price": "84.00",
+          "on_sale": true,
+          "sale_price": "74.00",
           "stock": 7
         },
         {
           "options": {
             "Household": "Dual-income family",
-            "Children": "1",
-            "Rate": "Regular (after Jan. 11)"
-          },
-          "price": "84.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "2",
-            "Rate": "Early bird (until Jan. 11)"
-          },
-          "price": "84.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "2",
-            "Rate": "Regular (after Jan. 11)"
+            "Children": "2"
           },
           "price": "94.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "84.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
-            "Children": "3",
-            "Rate": "Early bird (until Jan. 11)"
-          },
-          "price": "94.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "3",
-            "Rate": "Regular (after Jan. 11)"
+            "Children": "3"
           },
           "price": "104.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "94.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
-            "Children": "4",
-            "Rate": "Early bird (until Jan. 11)"
-          },
-          "price": "104.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "4",
-            "Rate": "Regular (after Jan. 11)"
+            "Children": "4"
           },
           "price": "114.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "104.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
-            "Children": "5+",
-            "Rate": "Early bird (until Jan. 11)"
-          },
-          "price": "114.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "5+",
-            "Rate": "Regular (after Jan. 11)"
+            "Children": "5+"
           },
           "price": "124.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "114.00",
           "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "1",
-            "Rate": "Early bird (until Jan. 11)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "1",
-            "Rate": "Regular (after Jan. 11)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "2",
-            "Rate": "Early bird (until Jan. 11)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "2",
-            "Rate": "Regular (after Jan. 11)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "3",
-            "Rate": "Early bird (until Jan. 11)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "3",
-            "Rate": "Regular (after Jan. 11)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "4",
-            "Rate": "Early bird (until Jan. 11)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "4",
-            "Rate": "Regular (after Jan. 11)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "5+",
-            "Rate": "Early bird (until Jan. 11)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "5+",
-            "Rate": "Regular (after Jan. 11)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "One-time credit transfer",
-            "Children": "1",
-            "Rate": "Early bird (until Jan. 11)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "One-time credit transfer",
-            "Children": "1",
-            "Rate": "Regular (after Jan. 11)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "One-time credit transfer",
-            "Children": "2",
-            "Rate": "Early bird (until Jan. 11)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "One-time credit transfer",
-            "Children": "2",
-            "Rate": "Regular (after Jan. 11)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "One-time credit transfer",
-            "Children": "3",
-            "Rate": "Early bird (until Jan. 11)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "One-time credit transfer",
-            "Children": "3",
-            "Rate": "Regular (after Jan. 11)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "One-time credit transfer",
-            "Children": "4",
-            "Rate": "Early bird (until Jan. 11)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "One-time credit transfer",
-            "Children": "4",
-            "Rate": "Regular (after Jan. 11)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "One-time credit transfer",
-            "Children": "5+",
-            "Rate": "Early bird (until Jan. 11)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "One-time credit transfer",
-            "Children": "5+",
-            "Rate": "Regular (after Jan. 11)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
         }
       ],
       "images": [
@@ -792,10 +252,10 @@
           "alt": "Orange fungus growing beside a mossy tree trunk"
         }
       ],
-      "updated": "2026-12-31T04:35:25.817000Z"
+      "updated": "2027-01-01T04:10:00.252000Z"
     },
     {
-      "title": "Free hike: cows, redwoods and meadows",
+      "title": "Moo-ve Over! Cows, Redwoods & Meadows: Free Family Adventure",
       "url": "https://familyadventuresquad.org/adventures/p/santa-cruz-mountains-family-hike",
       "tags": [
         "Sun‚ Jan 31",
@@ -815,40 +275,40 @@
           },
           "price": "0.00",
           "on_sale": false,
-          "stock": 3
+          "stock": 0
         }
       ],
       "images": [
         {
-          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/87f9652e-9b21-4e4f-b975-e94365f7980b/20260307_102859.jpg",
-          "alt": "20260307_102859.jpg"
+          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/87f9652e-9b21-4e4f-b975-e94365f7980b/fas-two-children-redwood-trail.jpg",
+          "alt": "Two children with backpacks and walking sticks on a sunlit redwood trail"
         },
         {
-          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/825bc0aa-a274-4f26-bad9-f8ccd569f571/A7534ADB-A336-4051-AC7D-DEBB08EDFFF8.HEIC.jpeg",
-          "alt": "A7534ADB-A336-4051-AC7D-DEBB08EDFFF8.HEIC.jpeg"
+          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/825bc0aa-a274-4f26-bad9-f8ccd569f571/fas-adults-children-grassy-hillside.jpeg",
+          "alt": "Adults and children walking a dog on a path across a grassy hillside"
         },
         {
-          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/95b34738-ecdb-42c1-8a09-024c9bf3d873/A173500E-4378-4C41-BFBE-003C82A20C66.HEIC.jpeg",
-          "alt": "A173500E-4378-4C41-BFBE-003C82A20C66.HEIC.jpeg"
+          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/95b34738-ecdb-42c1-8a09-024c9bf3d873/fas-children-exploring-grassy-hilltop.jpeg",
+          "alt": "Five children and an adult with a black dog exploring a grassy hilltop above forested hills"
         },
         {
-          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/e941a1a2-3263-49ae-9f3a-d946891f7457/B041FF49-D69E-4A0D-B474-562A4CD506ED.HEIC.jpeg",
-          "alt": "B041FF49-D69E-4A0D-B474-562A4CD506ED.HEIC.jpeg"
+          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/e941a1a2-3263-49ae-9f3a-d946891f7457/fas-children-playing-open-meadow.jpeg",
+          "alt": "Children playing in an open meadow above forested hills, under a wide sky"
         },
         {
-          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/68791833-ba85-4fcf-9e5b-1065df16e2f1/tempImageCqvjwi.gif",
-          "alt": "tempImageCqvjwi.gif"
+          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/68791833-ba85-4fcf-9e5b-1065df16e2f1/fas-two-children-walking-dogs.gif",
+          "alt": "Two children walking two dogs on a path through a green meadow"
         },
         {
-          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/f10ffdf3-62d7-4ef9-80f9-795efbd126b1/IMG_1630.jpeg",
-          "alt": "IMG_1630.jpeg"
+          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/f10ffdf3-62d7-4ef9-80f9-795efbd126b1/fas-children-dog-hillside-trail.jpeg",
+          "alt": "Children and adults on a narrow hillside trail, with a dog on a red leash"
         },
         {
-          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/8eaacd73-edca-42c7-8488-3347393d8eac/IMG_1633.jpeg",
-          "alt": "IMG_1633.jpeg"
+          "url": "https://images.squarespace-cdn.com/content/v1/6799541e51aabe5f108a883c/8eaacd73-edca-42c7-8488-3347393d8eac/fas-group-climbing-redwood-trail.jpeg",
+          "alt": "Adults, children and dogs walking up a trail through tall redwoods"
         }
       ],
-      "updated": "2026-12-31T04:35:28.933000Z"
+      "updated": "2027-01-01T05:12:10.266000Z"
     },
     {
       "title": "Family kayaking in Alameda",
@@ -859,536 +319,168 @@
         "Alameda",
         "Ages 3+"
       ],
-      "description_html": "<p>Harbor seals and an aircraft carrier. An easy paddle around the USS Hornet, then lunch and sand play nearby.</p><p>Sunday, May 2, 2027, 10:00 a.m. — about 1:15 p.m.</p><ul data-rte-list=\"default\"><li><p>Sun, May 2</p></li><li><p>10 am to about 1:15 pm</p></li><li><p>Alameda</p></li><li><p>Ages 3+</p></li><li><p>Easy</p></li><li><p>1.5 hours on the water</p></li></ul><h3>What the kids will do</h3><ul data-rte-list=\"default\"><li><p>Paddle around a WWII aircraft carrier on calm, protected water</p></li><li><p>Look for harbor seals, sea lions and pelicans</p></li><li><p>Dig in a big sand pit after lunch</p></li><li><p>Make friends with other adventurous kids</p></li></ul><h3>Included</h3><ul data-rte-list=\"default\"><li><p>A guided paddle, with an extra guide from the kayak vendor</p></li><li><p>Scavenger hunt, a craft and a treat for the kids</p></li><li><p>Digital guide and packing checklist</p></li><li><p>First-aid kit</p></li></ul><h3>Not included</h3><ul data-rte-list=\"default\"><li><p>Your kayak, $90 by Zelle. Paddles, life jackets in kids’ sizes and splash gear come with it</p></li><li><p>Lunch</p></li></ul><h3>Bring</h3><ul data-rte-list=\"default\"><li><p>Layers and a change of clothes</p></li><li><p>Water and snacks</p></li><li><p>Sun hat and sunscreen</p></li></ul><h3>After you book</h3><ol data-rte-list=\"default\"><li><p><strong>Check your email</strong><br />It has the meeting point, parking notes and packing list.</p></li><li><p><strong>Join the WhatsApp group</strong><br />Weather calls and last-minute news go there.</p></li><li><p><strong>Meet us there</strong><br />Your guide has the rest.</p></li></ol><h3>Also to pay</h3><p>Plan on $190 or more in all: from $100 here, plus $90 for your kayak, paid by Zelle after you book.</p><h3>Before you book</h3><p>Your kayak is held once its $90 arrives. If your plans change, you can move your payment to another trip once, within three months. Bookings aren’t refundable.</p><h3>Booking box</h3><ul data-rte-list=\"default\"><li><p>Single-income: Single-income means only one parent earns a paycheck.</p></li><li><p>Kayaks: Most families fit in one.</p></li><li><p>Free spot button: For lower-income families</p></li><li><p>Free spot: Free spots are for lower-income families only. It’s on the honor system, so we don’t ask for proof of income. More families ask than we can welcome, so a spot isn’t guaranteed. Send your request, with nothing to pay now, and we’ll let you know.</p></li><li><p>Credit: Moving your payment from an earlier trip? <a href=\"mailto:miranda@familyadventuresquad.org\" rel=\"noopener\">Email Miranda</a> before you book.</p></li></ul>",
+      "description_html": "<p>Paddle around a real aircraft carrier and look for harbor seals, all on calm, protected water. Lunch and sand play after.</p><p>Sunday, May 2, 2027, 10:00 a.m. — about 1:15 p.m.</p><ul data-rte-list=\"default\"><li><p>Sun, May 2</p></li><li><p>10 am to about 1:15 pm</p></li><li><p>Alameda</p></li><li><p>Ages 3+</p></li><li><p>Easy</p></li><li><p>1.5 hours on the water</p></li></ul><h3>What the kids will do</h3><ul data-rte-list=\"default\"><li><p>Paddle around a WWII aircraft carrier on calm, protected water</p></li><li><p>Look for harbor seals, sea lions and pelicans</p></li><li><p>Dig in a big sand pit after lunch</p></li><li><p>Make friends with other adventurous kids</p></li></ul><h3>Included</h3><ul data-rte-list=\"default\"><li><p>A guided paddle, with an extra guide from the kayak vendor</p></li><li><p>Scavenger hunt, a craft and a treat for the kids</p></li><li><p>Digital guide and packing checklist</p></li><li><p>First-aid kit</p></li></ul><h3>Not included</h3><ul data-rte-list=\"default\"><li><p>Your kayak, $90 by Zelle. Paddles, life jackets in kids’ sizes and splash gear come with it</p></li><li><p>Lunch</p></li></ul><h3>Bring</h3><ul data-rte-list=\"default\"><li><p>Layers and a change of clothes</p></li><li><p>Water and snacks</p></li><li><p>Sun hat and sunscreen</p></li></ul><h3>After you book</h3><ol data-rte-list=\"default\"><li><p><strong>Check your email</strong><br />It has the meeting point, parking notes and packing list.</p></li><li><p><strong>Join the WhatsApp group</strong><br />Weather calls and last-minute news go there.</p></li><li><p><strong>Meet us there</strong><br />Your guide has the rest.</p></li></ol><h3>Before you book</h3><p>Your kayaks are held once your Zelle payment arrives. Plans change with kids. You can move your booking to another trip once, within three months. We don’t give refunds.</p><h3>Booking box</h3><ul data-rte-list=\"default\"><li><p>Single-income: Single-income means only one parent earns a paycheck.</p></li><li><p>Kayaks: Most families fit in one.</p></li><li><p>1 kayak: One kayak fits 1 adult and up to 2 kids, 2 adults, or 2 adults and 1 child of 90 lb or under. 2 adults with 2 small kids can fit too, if one is a small 3-year-old who can sit between a parent’s legs.</p></li><li><p>2 kayaks: Two kayaks fit 2 adults and up to 4 kids, with 1 adult and 1 or 2 kids in each. On your own with 3 or more kids? <a href=\"https://familyadventuresquad.org/contact-us\" rel=\"noopener\">Contact us</a> before you book.</p></li><li><p>Free spot button: For lower-income families</p></li><li><p>Free spot: Free spots are for lower-income families only. It’s on the honor system, we don’t ask for proof of income. There is more interest than we can accommodate, so free spots aren’t guaranteed. Send your request, with nothing to pay, and we’ll contact you if we can welcome your family.</p></li><li><p>Credit: Credit from an earlier trip? Book as usual and enter your code at checkout. No code yet? <a href=\"https://familyadventuresquad.org/contact-us\" rel=\"noopener\">Contact us</a>.</p></li></ul>",
       "currency": "USD",
       "variants": [
         {
           "options": {
             "Household": "Single-income family",
             "Children": "Up to 2",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "1 kayak"
-          },
-          "price": "80.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "Up to 2",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "2 kayaks (+$50)"
-          },
-          "price": "130.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "Up to 2",
-            "Rate": "Regular (after Dec. 27)",
             "Kayaks": "1 kayak"
           },
           "price": "100.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 7
         },
         {
           "options": {
             "Household": "Single-income family",
             "Children": "Up to 2",
-            "Rate": "Regular (after Dec. 27)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "150.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 7
         },
         {
           "options": {
             "Household": "Single-income family",
             "Children": "3",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "1 kayak"
-          },
-          "price": "90.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "3",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "2 kayaks (+$50)"
-          },
-          "price": "140.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "3",
-            "Rate": "Regular (after Dec. 27)",
             "Kayaks": "1 kayak"
           },
           "price": "110.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 7
         },
         {
           "options": {
             "Household": "Single-income family",
             "Children": "3",
-            "Rate": "Regular (after Dec. 27)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "160.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 7
         },
         {
           "options": {
             "Household": "Single-income family",
             "Children": "4",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "1 kayak"
-          },
-          "price": "100.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "4",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "2 kayaks (+$50)"
-          },
-          "price": "150.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "4",
-            "Rate": "Regular (after Dec. 27)",
             "Kayaks": "1 kayak"
           },
           "price": "120.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 7
         },
         {
           "options": {
             "Household": "Single-income family",
             "Children": "4",
-            "Rate": "Regular (after Dec. 27)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "170.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 7
         },
         {
           "options": {
             "Household": "Single-income family",
             "Children": "5+",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "1 kayak"
-          },
-          "price": "110.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "5+",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "2 kayaks (+$50)"
-          },
-          "price": "160.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "5+",
-            "Rate": "Regular (after Dec. 27)",
             "Kayaks": "1 kayak"
           },
           "price": "130.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 7
         },
         {
           "options": {
             "Household": "Single-income family",
             "Children": "5+",
-            "Rate": "Regular (after Dec. 27)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "180.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 7
         },
         {
           "options": {
             "Household": "Dual-income family",
             "Children": "Up to 2",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "1 kayak"
-          },
-          "price": "100.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "Up to 2",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "2 kayaks (+$50)"
-          },
-          "price": "150.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "Up to 2",
-            "Rate": "Regular (after Dec. 27)",
             "Kayaks": "1 kayak"
           },
           "price": "120.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 7
         },
         {
           "options": {
             "Household": "Dual-income family",
             "Children": "Up to 2",
-            "Rate": "Regular (after Dec. 27)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "170.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 7
         },
         {
           "options": {
             "Household": "Dual-income family",
             "Children": "3",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "1 kayak"
-          },
-          "price": "110.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "3",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "2 kayaks (+$50)"
-          },
-          "price": "160.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "3",
-            "Rate": "Regular (after Dec. 27)",
             "Kayaks": "1 kayak"
           },
           "price": "130.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 7
         },
         {
           "options": {
             "Household": "Dual-income family",
             "Children": "3",
-            "Rate": "Regular (after Dec. 27)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "180.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 7
         },
         {
           "options": {
             "Household": "Dual-income family",
             "Children": "4",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "1 kayak"
-          },
-          "price": "120.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "4",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "2 kayaks (+$50)"
-          },
-          "price": "170.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "4",
-            "Rate": "Regular (after Dec. 27)",
             "Kayaks": "1 kayak"
           },
           "price": "140.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 7
         },
         {
           "options": {
             "Household": "Dual-income family",
             "Children": "4",
-            "Rate": "Regular (after Dec. 27)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "190.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 7
         },
         {
           "options": {
             "Household": "Dual-income family",
             "Children": "5+",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "1 kayak"
-          },
-          "price": "130.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "5+",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "2 kayaks (+$50)"
-          },
-          "price": "180.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "5+",
-            "Rate": "Regular (after Dec. 27)",
             "Kayaks": "1 kayak"
           },
           "price": "150.00",
           "on_sale": false,
-          "stock": 0
+          "stock": 7
         },
         {
           "options": {
             "Household": "Dual-income family",
             "Children": "5+",
-            "Rate": "Regular (after Dec. 27)",
             "Kayaks": "2 kayaks (+$50)"
           },
           "price": "200.00",
           "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "Up to 2",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "1 kayak"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "Up to 2",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "2 kayaks (+$50)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "Up to 2",
-            "Rate": "Regular (after Dec. 27)",
-            "Kayaks": "1 kayak"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "Up to 2",
-            "Rate": "Regular (after Dec. 27)",
-            "Kayaks": "2 kayaks (+$50)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "3",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "1 kayak"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "3",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "2 kayaks (+$50)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "3",
-            "Rate": "Regular (after Dec. 27)",
-            "Kayaks": "1 kayak"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "3",
-            "Rate": "Regular (after Dec. 27)",
-            "Kayaks": "2 kayaks (+$50)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "4",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "1 kayak"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "4",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "2 kayaks (+$50)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "4",
-            "Rate": "Regular (after Dec. 27)",
-            "Kayaks": "1 kayak"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "4",
-            "Rate": "Regular (after Dec. 27)",
-            "Kayaks": "2 kayaks (+$50)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "5+",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "1 kayak"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "5+",
-            "Rate": "Early bird (until Dec. 27)",
-            "Kayaks": "2 kayaks (+$50)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "5+",
-            "Rate": "Regular (after Dec. 27)",
-            "Kayaks": "1 kayak"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "5+",
-            "Rate": "Regular (after Dec. 27)",
-            "Kayaks": "2 kayaks (+$50)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "stock": 0
+          "stock": 7
         }
       ],
       "images": [
@@ -1417,7 +509,7 @@
           "alt": "Kayaks lined up on a beach with people getting ready"
         }
       ],
-      "updated": "2026-12-31T04:35:36.866000Z"
+      "updated": "2027-01-01T02:11:02.958000Z"
     },
     {
       "title": "Moms’ cozy cabin retreat",
@@ -1502,7 +594,7 @@
           "alt": "A yellow banana slug on moss and fallen redwood needles"
         }
       ],
-      "updated": "2026-12-31T04:54:29.622000Z"
+      "updated": "2027-01-01T04:09:58.136000Z"
     },
     {
       "title": "Pinnacles Easter camping",
@@ -1513,24 +605,15 @@
         "Easy",
         "All ages"
       ],
-      "description_html": "<p>Bat caves and condors. Headlamps on for the caves, then s’mores by the fire.</p><p>Friday, March 26 — Sunday, March 28, 2027</p><ul data-rte-list=\"default\"><li><p>Fri to Sun, Mar 26–28</p></li><li><p>Two nights</p></li><li><p>Pinnacles National Park</p></li><li><p>All ages</p></li><li><p>Easy</p></li></ul><h3>What the kids will do</h3><ul data-rte-list=\"default\"><li><p>Explore talus caves by headlamp</p></li><li><p>Watch the sky for California condors</p></li><li><p>Look for frogs and swimming snakes from the lake’s little beach</p></li><li><p>Set off a volcano experiment and learn how the rocks were made</p></li><li><p>Open Easter goodie bags and toast s’mores with other families</p></li></ul><p>“What an incredible weekend! Thank you for all the fun times and wonderful pictures.” A family who camped with us at Pinnacles</p><h3>Included</h3><ul data-rte-list=\"default\"><li><p>Your campsite spot</p></li><li><p>Guided hikes</p></li><li><p>Firewood and s’mores</p></li><li><p>Easter crafts and camp treats</p></li><li><p>Help with setting up</p></li></ul><h3>Not included</h3><ul data-rte-list=\"default\"><li><p>Food</p></li><li><p>Tent and camping gear</p></li></ul><h3>Bring</h3><ul data-rte-list=\"default\"><li><p>Tent, sleeping bags and pads</p></li><li><p>Food to cook. Potluck sides are welcome</p></li><li><p>A headlamp each</p></li></ul><h3>After you book</h3><ol data-rte-list=\"default\"><li><p><strong>Check your email</strong><br />It has the meeting point, parking notes and packing list.</p></li><li><p><strong>Join the WhatsApp group</strong><br />Weather calls and last-minute news go there.</p></li><li><p><strong>Meet us there</strong><br />Your guide has the rest.</p></li></ol><h3>Before you book</h3><p>Everyone pays the same price, babies and young children included. The early price ends January 31, or when those places are gone. The trip goes ahead rain or shine. Not refundable.</p><h3>Booking box</h3><ul data-rte-list=\"default\"><li><p>Option by Jan. 31: Early price (until Jan. 31)</p></li><li><p>Option: Regular price</p></li></ul>",
+      "description_html": "<p>Bat caves by headlamp, condors overhead and s’mores by the fire. An Easter weekend with other adventurous families.</p><p>Friday, March 26 — Sunday, March 28, 2027</p><ul data-rte-list=\"default\"><li><p>Fri to Sun, Mar 26–28</p></li><li><p>Two nights</p></li><li><p>Pinnacles National Park</p></li><li><p>All ages</p></li><li><p>Easy</p></li></ul><h3>What the kids will do</h3><ul data-rte-list=\"default\"><li><p>Explore talus caves by headlamp</p></li><li><p>Watch the sky for California condors</p></li><li><p>Look for frogs and swimming snakes from the lake’s little beach</p></li><li><p>Set off a volcano experiment and learn how the rocks were made</p></li><li><p>Open Easter goodie bags and toast s’mores with other families</p></li></ul><h3>Included</h3><ul data-rte-list=\"default\"><li><p>Your campsite spot</p></li><li><p>Guided hikes</p></li><li><p>Firewood and s’mores</p></li><li><p>Easter crafts and camp treats</p></li><li><p>Help with setting up</p></li></ul><h3>Not included</h3><ul data-rte-list=\"default\"><li><p>Food</p></li><li><p>Tent and camping gear</p></li></ul><h3>Bring</h3><ul data-rte-list=\"default\"><li><p>Tent, sleeping bags and pads</p></li><li><p>Food to cook. Potluck sides are welcome</p></li><li><p>A headlamp each</p></li></ul><h3>After you book</h3><ol data-rte-list=\"default\"><li><p><strong>Check your email</strong><br />It has the meeting point, parking notes and packing list.</p></li><li><p><strong>Join the WhatsApp group</strong><br />Weather calls and last-minute news go there.</p></li><li><p><strong>Meet us there</strong><br />Your guide has the rest.</p></li></ol><h3>Before you book</h3><p>Everyone pays the same price, babies and young children included. The early price ends January 31. The trip goes ahead rain or shine. Not refundable.</p><h3>Booking box</h3><ul data-rte-list=\"default\"><li><p>Early bird: until January 31</p></li></ul>",
       "currency": "USD",
       "variants": [
         {
-          "options": {
-            "Pricing Types": "$115 per person (while supplies last, or by Jan. 31)"
-          },
-          "price": "115.00",
-          "on_sale": false,
-          "stock": 14
-        },
-        {
-          "options": {
-            "Pricing Types": "$135 per person"
-          },
+          "options": {},
           "price": "135.00",
-          "on_sale": false,
-          "stock": 10
+          "on_sale": true,
+          "sale_price": "115.00",
+          "stock": 24
         }
       ],
       "images": [
@@ -1559,7 +642,7 @@
           "alt": "An adult carrying a child on a rocky trail"
         }
       ],
-      "updated": "2026-12-31T04:35:33.689000Z"
+      "updated": "2026-12-31T22:41:57.597000Z"
     },
     {
       "title": "Liquid Starlight kayaking and camping",
@@ -1570,7 +653,7 @@
         "Easy",
         "Ages 5+"
       ],
-      "description_html": "<p>A private night paddle through glowing water. When Tomales Bay glows, every paddle stroke lights up the water.</p><p>Saturday, August 28 — Sunday, August 29, 2027</p><ul data-rte-list=\"default\"><li><p>Sat to Sun, Aug 28–29</p></li><li><p>One night</p></li><li><p>Point Reyes</p></li><li><p>Ages 5+</p></li><li><p>Easy</p></li></ul><h3>What the kids will do</h3><ul data-rte-list=\"default\"><li><p>Paddle Tomales Bay after dark on a private tour</p></li><li><p>Come for the best chance of a glow: late August is peak season, and the moon will be down</p></li><li><p>Bring kids as young as 5. Public tours usually start at 13</p></li><li><p>Spend the afternoon at the beach</p></li><li><p>Camp under the stars with a campfire</p></li><li><p>Listen for tule elk, and maybe meet the campground’s goats</p></li></ul><h3>Included</h3><ul data-rte-list=\"default\"><li><p>Private guided kayak tour, one guide for every six people</p></li><li><p>Your campsite spot at Olema Campground</p></li><li><p>S’mores, firewood and kids’ activities</p></li><li><p>Help with setting up</p></li></ul><h3>Not included</h3><ul data-rte-list=\"default\"><li><p>Meals</p></li><li><p>Tent and camping gear</p></li><li><p>Beach parking</p></li></ul><h3>Bring</h3><ul data-rte-list=\"default\"><li><p>Tent, sleeping bags and pads</p></li><li><p>Headlamps. Tent sites have no electricity</p></li><li><p>Warm layers and dry clothes for the paddle</p></li></ul><h3>After you book</h3><ol data-rte-list=\"default\"><li><p><strong>Check your email</strong><br />It has the meeting point, parking notes and packing list.</p></li><li><p><strong>Join the WhatsApp group</strong><br />Weather calls and last-minute news go there.</p></li><li><p><strong>Meet us there</strong><br />Your guide has the rest.</p></li></ol><h3>Before you book</h3><p>Everyone pays the same price, children included. The early price is for the first 4 places. Every child paddles with an adult, one to one. If weather stops the paddle, the backup date is Saturday, September 25. Not refundable.</p><h3>Booking box</h3><ul data-rte-list=\"default\"><li><p>Option early bird: Early price (first 4 places)</p></li><li><p>Option: Regular price</p></li></ul>",
+      "description_html": "<p>When Tomales Bay glows, every paddle stroke lights up the water. A private night tour for kids as young as 5, then a night under the stars.</p><p>Saturday, August 28 — Sunday, August 29, 2027</p><ul data-rte-list=\"default\"><li><p>Sat to Sun, Aug 28–29</p></li><li><p>One night</p></li><li><p>Point Reyes</p></li><li><p>Ages 5+</p></li><li><p>Easy</p></li></ul><h3>What the kids will do</h3><ul data-rte-list=\"default\"><li><p>Paddle Tomales Bay after dark on a private tour</p></li><li><p>Come for the best chance of a glow: late August is peak season, and the moon will be down</p></li><li><p>Bring kids as young as 5. Public tours usually start at 13</p></li><li><p>Spend the afternoon at the beach</p></li><li><p>Camp under the stars with a campfire</p></li><li><p>Listen for tule elk, and maybe meet the campground’s goats</p></li></ul><h3>Included</h3><ul data-rte-list=\"default\"><li><p>Private guided kayak tour, one guide for every six people</p></li><li><p>Your campsite spot at Olema Campground</p></li><li><p>S’mores, firewood and kids’ activities</p></li><li><p>Help with setting up</p></li></ul><h3>Not included</h3><ul data-rte-list=\"default\"><li><p>Meals</p></li><li><p>Tent and camping gear</p></li><li><p>Beach parking</p></li></ul><h3>Bring</h3><ul data-rte-list=\"default\"><li><p>Tent, sleeping bags and pads</p></li><li><p>Headlamps. Tent sites have no electricity</p></li><li><p>Warm layers and dry clothes for the paddle</p></li></ul><h3>After you book</h3><ol data-rte-list=\"default\"><li><p><strong>Check your email</strong><br />It has the meeting point, parking notes and packing list.</p></li><li><p><strong>Join the WhatsApp group</strong><br />Weather calls and last-minute news go there.</p></li><li><p><strong>Meet us there</strong><br />Your guide has the rest.</p></li></ol><h3>Before you book</h3><p>Anyone over 6’6” or 280 lbs: <a href=\"https://familyadventuresquad.org/contact-us\" rel=\"noopener\">contact us</a> before booking. Everyone pays the same price, children included. The early price is for the first 4 places. Every child paddles with an adult, one to one. If weather stops the paddle, the backup date is Saturday, September 25. Not refundable.</p><h3>Booking box</h3><ul data-rte-list=\"default\"><li><p>Option early bird: Early price (first 4 places)</p></li><li><p>Option: Regular price</p></li></ul>",
       "currency": "USD",
       "variants": [
         {
@@ -1616,7 +699,7 @@
           "alt": "Two children in hoods, one with a lizard on their arm"
         }
       ],
-      "updated": "2026-12-31T04:35:38.482000Z"
+      "updated": "2027-01-01T00:32:32.247000Z"
     },
     {
       "title": "Presidents’ Day tree swings",
@@ -1627,248 +710,88 @@
         "Easy",
         "All ages"
       ],
-      "description_html": "<p>Bay views and a duck pond. Hidden swings that send you out over the view.</p><p>Monday, February 15, 2027, 10:30 a.m. — 1:00 p.m.</p><ul data-rte-list=\"default\"><li><p>Mon, Feb 15</p></li><li><p>10:30 am to 1 pm</p></li><li><p>Peninsula</p></li><li><p>All ages</p></li><li><p>Easy</p></li><li><p>2.2 miles</p></li></ul><h3>What the kids will do</h3><ul data-rte-list=\"default\"><li><p>Soar on several tree swings. Grown-ups get a turn, too</p></li><li><p>Listen for the frog chorus at the pond</p></li><li><p>Make art at the swings</p></li><li><p>Picnic along the way</p></li></ul><h3>Included</h3><ul data-rte-list=\"default\"><li><p>Guided walk and scavenger hunt</p></li><li><p>Craft and a treat for each child</p></li><li><p>Digital guide and packing checklist</p></li><li><p>First-aid kit</p></li></ul><h3>Not included</h3><ul data-rte-list=\"default\"><li><p>Food</p></li></ul><h3>Bring</h3><ul data-rte-list=\"default\"><li><p>A picnic</p></li><li><p>Layers and water</p></li></ul><h3>After you book</h3><ol data-rte-list=\"default\"><li><p><strong>Check your email</strong><br />It has the meeting point, parking notes and packing list.</p></li><li><p><strong>Meet us there</strong><br />Your guide has the rest.</p></li></ol><h3>Before you book</h3><p>If your plans change, you can move your payment to another trip once, within three months. Bookings aren’t refundable.</p><h3>Booking box</h3><ul data-rte-list=\"default\"><li><p>Single-income: Single-income means only one parent earns a paycheck.</p></li><li><p>Free spot button: For lower-income families</p></li><li><p>Free spot: Free spots are for lower-income families only. It’s on the honor system, so we don’t ask for proof of income. More families ask than we can welcome, so a spot isn’t guaranteed. Send your request, with nothing to pay now, and we’ll let you know.</p></li><li><p>Credit: Moving your payment from an earlier trip? <a href=\"mailto:miranda@familyadventuresquad.org\" rel=\"noopener\">Email Miranda</a> before you book.</p></li></ul>",
+      "description_html": "<p>Swing out over a view of the Bay, then listen for the frog chorus at the pond. Grown-ups get a turn, too.</p><p>Monday, February 15, 2027, 10:30 a.m. — 1:00 p.m.</p><ul data-rte-list=\"default\"><li><p>Mon, Feb 15</p></li><li><p>10:30 am to 1 pm</p></li><li><p>Peninsula</p></li><li><p>All ages</p></li><li><p>Easy</p></li><li><p>2.2 miles</p></li></ul><h3>What the kids will do</h3><ul data-rte-list=\"default\"><li><p>Soar on several tree swings. Grown-ups get a turn, too</p></li><li><p>Listen for the frog chorus at the pond</p></li><li><p>Make art at the swings</p></li><li><p>Picnic along the way</p></li></ul><h3>Included</h3><ul data-rte-list=\"default\"><li><p>Guided walk and scavenger hunt</p></li><li><p>Craft and a treat for each child</p></li><li><p>Digital guide and packing checklist</p></li><li><p>First-aid kit</p></li></ul><h3>Not included</h3><ul data-rte-list=\"default\"><li><p>Food</p></li></ul><h3>Bring</h3><ul data-rte-list=\"default\"><li><p>A picnic</p></li><li><p>Layers and water</p></li></ul><h3>After you book</h3><ol data-rte-list=\"default\"><li><p><strong>Check your email</strong><br />It has the meeting point, parking notes and packing list.</p></li><li><p><strong>Meet us there</strong><br />Your guide has the rest.</p></li></ol><h3>Before you book</h3><p>Plans change with kids. You can move your booking to another trip once, within three months. We don’t give refunds.</p><h3>Booking box</h3><ul data-rte-list=\"default\"><li><p>Early bird: until February 8</p></li><li><p>Single-income: Single-income means only one parent earns a paycheck.</p></li><li><p>Free spot button: For lower-income families</p></li><li><p>Free spot: Free spots are for lower-income families only. It’s on the honor system, we don’t ask for proof of income. There is more interest than we can accommodate, so free spots aren’t guaranteed. Send your request, with nothing to pay, and we’ll contact you if we can welcome your family.</p></li><li><p>Credit: Credit from an earlier trip? Book as usual and enter your code at checkout. No code yet? <a href=\"https://familyadventuresquad.org/contact-us\" rel=\"noopener\">Contact us</a>.</p></li></ul>",
       "currency": "USD",
       "variants": [
         {
           "options": {
             "Household": "Single-income family",
-            "Children": "Up to 2",
-            "Rate": "Early bird (until Feb. 8)"
-          },
-          "price": "74.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "Up to 2",
-            "Rate": "Regular (after Feb. 8)"
+            "Children": "Up to 2"
           },
           "price": "84.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "74.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Single-income family",
-            "Children": "3",
-            "Rate": "Early bird (until Feb. 8)"
-          },
-          "price": "94.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "3",
-            "Rate": "Regular (after Feb. 8)"
+            "Children": "3"
           },
           "price": "104.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "94.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Single-income family",
-            "Children": "4",
-            "Rate": "Early bird (until Feb. 8)"
-          },
-          "price": "114.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "4",
-            "Rate": "Regular (after Feb. 8)"
+            "Children": "4"
           },
           "price": "124.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "114.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Single-income family",
-            "Children": "5+",
-            "Rate": "Early bird (until Feb. 8)"
-          },
-          "price": "134.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "5+",
-            "Rate": "Regular (after Feb. 8)"
+            "Children": "5+"
           },
           "price": "144.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "134.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
-            "Children": "Up to 2",
-            "Rate": "Early bird (until Feb. 8)"
-          },
-          "price": "89.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "Up to 2",
-            "Rate": "Regular (after Feb. 8)"
+            "Children": "Up to 2"
           },
           "price": "99.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "89.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
-            "Children": "3",
-            "Rate": "Early bird (until Feb. 8)"
-          },
-          "price": "109.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "3",
-            "Rate": "Regular (after Feb. 8)"
+            "Children": "3"
           },
           "price": "119.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "109.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
-            "Children": "4",
-            "Rate": "Early bird (until Feb. 8)"
-          },
-          "price": "129.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "4",
-            "Rate": "Regular (after Feb. 8)"
+            "Children": "4"
           },
           "price": "139.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "129.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
-            "Children": "5+",
-            "Rate": "Early bird (until Feb. 8)"
-          },
-          "price": "149.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "5+",
-            "Rate": "Regular (after Feb. 8)"
+            "Children": "5+"
           },
           "price": "159.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "149.00",
           "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "Up to 2",
-            "Rate": "Early bird (until Feb. 8)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "Up to 2",
-            "Rate": "Regular (after Feb. 8)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "3",
-            "Rate": "Early bird (until Feb. 8)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "3",
-            "Rate": "Regular (after Feb. 8)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "4",
-            "Rate": "Early bird (until Feb. 8)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "4",
-            "Rate": "Regular (after Feb. 8)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "5+",
-            "Rate": "Early bird (until Feb. 8)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "5+",
-            "Rate": "Regular (after Feb. 8)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
         }
       ],
       "images": [
@@ -1897,7 +820,7 @@
           "alt": "Ducks swimming on a green pond"
         }
       ],
-      "updated": "2026-12-31T04:35:30.485000Z"
+      "updated": "2026-12-31T20:26:25.815000Z"
     },
     {
       "title": "Easter egg hunt in the tree tunnel",
@@ -1908,248 +831,88 @@
         "Easy",
         "All ages"
       ],
-      "description_html": "<p>Stick forts, giant logs and beach play. Nearly half a mile of cypress tunnel, with treats hidden along it.</p><p>Sunday, March 14, 2027, 10:30 a.m. — 1:00 p.m.</p><ul data-rte-list=\"default\"><li><p>Sun, Mar 14</p></li><li><p>10:30 am to 1 pm</p></li><li><p>Near Half Moon Bay</p></li><li><p>All ages</p></li><li><p>Easy</p></li><li><p>2.4 miles</p></li></ul><h3>What the kids will do</h3><ul data-rte-list=\"default\"><li><p>Hunt for eggs through the tree tunnel</p></li><li><p>Play in stick forts and climb giant logs</p></li><li><p>Collect shells and build sandcastles on the beach</p></li><li><p>Look for early wildflowers, pelicans and maybe a horse</p></li></ul><h3>Included</h3><ul data-rte-list=\"default\"><li><p>Egg hunt and a goodie bag for each child</p></li><li><p>Guided walk, scavenger hunt and crafts</p></li><li><p>Digital guide and packing checklist</p></li><li><p>First-aid kit</p></li></ul><h3>Not included</h3><ul data-rte-list=\"default\"><li><p>Food</p></li></ul><h3>Bring</h3><ul data-rte-list=\"default\"><li><p>A basket or bag</p></li><li><p>Windproof layers, and binoculars if you have them</p></li><li><p>Snacks and water</p></li></ul><h3>After you book</h3><ol data-rte-list=\"default\"><li><p><strong>Check your email</strong><br />It has the meeting point, parking notes and packing list.</p></li><li><p><strong>Meet us there</strong><br />Your guide has the rest.</p></li></ol><h3>Before you book</h3><p>Clocks go forward that morning. If your plans change, you can move your payment to another trip once, within three months. Bookings aren’t refundable.</p><h3>Booking box</h3><ul data-rte-list=\"default\"><li><p>Single-income: Single-income means only one parent earns a paycheck.</p></li><li><p>Free spot button: For lower-income families</p></li><li><p>Free spot: Free spots are for lower-income families only. It’s on the honor system, so we don’t ask for proof of income. More families ask than we can welcome, so a spot isn’t guaranteed. Send your request, with nothing to pay now, and we’ll let you know.</p></li><li><p>Credit: Moving your payment from an earlier trip? <a href=\"mailto:miranda@familyadventuresquad.org\" rel=\"noopener\">Email Miranda</a> before you book.</p></li></ul>",
+      "description_html": "<p>An egg hunt through a tunnel of cypress trees, then stick forts, giant logs and sandcastles on the beach.</p><p>Sunday, March 14, 2027, 10:30 a.m. — 1:00 p.m.</p><ul data-rte-list=\"default\"><li><p>Sun, Mar 14</p></li><li><p>10:30 am to 1 pm</p></li><li><p>Near Half Moon Bay</p></li><li><p>All ages</p></li><li><p>Easy</p></li><li><p>2.4 miles</p></li></ul><h3>What the kids will do</h3><ul data-rte-list=\"default\"><li><p>Hunt for eggs through the tree tunnel</p></li><li><p>Play in stick forts and climb giant logs</p></li><li><p>Collect shells and build sandcastles on the beach</p></li><li><p>Look for early wildflowers, pelicans and maybe a horse</p></li></ul><h3>Included</h3><ul data-rte-list=\"default\"><li><p>Egg hunt and a goodie bag for each child</p></li><li><p>Guided walk, scavenger hunt and crafts</p></li><li><p>Digital guide and packing checklist</p></li><li><p>First-aid kit</p></li></ul><h3>Not included</h3><ul data-rte-list=\"default\"><li><p>Food</p></li></ul><h3>Bring</h3><ul data-rte-list=\"default\"><li><p>A basket or bag</p></li><li><p>Windproof layers, and binoculars if you have them</p></li><li><p>Snacks and water</p></li></ul><h3>After you book</h3><ol data-rte-list=\"default\"><li><p><strong>Check your email</strong><br />It has the meeting point, parking notes and packing list.</p></li><li><p><strong>Meet us there</strong><br />Your guide has the rest.</p></li></ol><h3>Before you book</h3><p>Clocks go forward that morning. Plans change with kids. You can move your booking to another trip once, within three months. We don’t give refunds.</p><h3>Booking box</h3><ul data-rte-list=\"default\"><li><p>Early bird: until March 7</p></li><li><p>Single-income: Single-income means only one parent earns a paycheck.</p></li><li><p>Free spot button: For lower-income families</p></li><li><p>Free spot: Free spots are for lower-income families only. It’s on the honor system, we don’t ask for proof of income. There is more interest than we can accommodate, so free spots aren’t guaranteed. Send your request, with nothing to pay, and we’ll contact you if we can welcome your family.</p></li><li><p>Credit: Credit from an earlier trip? Book as usual and enter your code at checkout. No code yet? <a href=\"https://familyadventuresquad.org/contact-us\" rel=\"noopener\">Contact us</a>.</p></li></ul>",
       "currency": "USD",
       "variants": [
         {
           "options": {
             "Household": "Single-income family",
-            "Children": "Up to 2",
-            "Rate": "Early bird (until Mar. 7)"
-          },
-          "price": "74.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "Up to 2",
-            "Rate": "Regular (after Mar. 7)"
+            "Children": "Up to 2"
           },
           "price": "84.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "74.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Single-income family",
-            "Children": "3",
-            "Rate": "Early bird (until Mar. 7)"
-          },
-          "price": "94.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "3",
-            "Rate": "Regular (after Mar. 7)"
+            "Children": "3"
           },
           "price": "104.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "94.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Single-income family",
-            "Children": "4",
-            "Rate": "Early bird (until Mar. 7)"
-          },
-          "price": "114.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "4",
-            "Rate": "Regular (after Mar. 7)"
+            "Children": "4"
           },
           "price": "124.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "114.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Single-income family",
-            "Children": "5+",
-            "Rate": "Early bird (until Mar. 7)"
-          },
-          "price": "134.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "5+",
-            "Rate": "Regular (after Mar. 7)"
+            "Children": "5+"
           },
           "price": "144.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "134.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
-            "Children": "Up to 2",
-            "Rate": "Early bird (until Mar. 7)"
-          },
-          "price": "89.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "Up to 2",
-            "Rate": "Regular (after Mar. 7)"
+            "Children": "Up to 2"
           },
           "price": "99.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "89.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
-            "Children": "3",
-            "Rate": "Early bird (until Mar. 7)"
-          },
-          "price": "109.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "3",
-            "Rate": "Regular (after Mar. 7)"
+            "Children": "3"
           },
           "price": "119.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "109.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
-            "Children": "4",
-            "Rate": "Early bird (until Mar. 7)"
-          },
-          "price": "129.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "4",
-            "Rate": "Regular (after Mar. 7)"
+            "Children": "4"
           },
           "price": "139.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "129.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
-            "Children": "5+",
-            "Rate": "Early bird (until Mar. 7)"
-          },
-          "price": "149.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "5+",
-            "Rate": "Regular (after Mar. 7)"
+            "Children": "5+"
           },
           "price": "159.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "149.00",
           "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "Up to 2",
-            "Rate": "Early bird (until Mar. 7)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "Up to 2",
-            "Rate": "Regular (after Mar. 7)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "3",
-            "Rate": "Early bird (until Mar. 7)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "3",
-            "Rate": "Regular (after Mar. 7)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "4",
-            "Rate": "Early bird (until Mar. 7)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "4",
-            "Rate": "Regular (after Mar. 7)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "5+",
-            "Rate": "Early bird (until Mar. 7)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "5+",
-            "Rate": "Regular (after Mar. 7)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
         }
       ],
       "images": [
@@ -2178,7 +941,7 @@
           "alt": "A smiling adult and three children on a sandy bluff with ocean waves behind them"
         }
       ],
-      "updated": "2026-12-31T04:35:32.061000Z"
+      "updated": "2026-12-31T20:26:27.085000Z"
     },
     {
       "title": "Little Yosemite waterfalls",
@@ -2189,248 +952,88 @@
         "Easy",
         "All ages"
       ],
-      "description_html": "<p>Boulders to slide down and creek beaches. Our spring favorite, when the creek is full and the hills are green.</p><p>Sunday, April 11, 2027, 10:30 a.m. — 1:00 p.m.</p><ul data-rte-list=\"default\"><li><p>Sun, Apr 11</p></li><li><p>10:30 am to 1 pm</p></li><li><p>East Bay</p></li><li><p>All ages</p></li><li><p>Easy</p></li><li><p>2.4 miles</p></li></ul><h3>What the kids will do</h3><ul data-rte-list=\"default\"><li><p>Climb boulders and slide back down</p></li><li><p>Watch waterfalls rush through a rocky gorge</p></li><li><p>Turn rock detective on the creek’s sandy banks</p></li><li><p>Look for newts, lizards and spring wildflowers</p></li></ul><h3>Included</h3><ul data-rte-list=\"default\"><li><p>Guided walk and scavenger hunt</p></li><li><p>Craft and a treat for each child</p></li><li><p>Digital guide and packing checklist</p></li><li><p>First-aid kit</p></li></ul><h3>Not included</h3><ul data-rte-list=\"default\"><li><p>Food</p></li><li><p>Ice cream afterward, if you want it</p></li></ul><h3>Bring</h3><ul data-rte-list=\"default\"><li><p>Lunch, snacks and water</p></li><li><p>Shoes with good grip</p></li></ul><h3>After you book</h3><ol data-rte-list=\"default\"><li><p><strong>Check your email</strong><br />It has the meeting point, parking notes and packing list.</p></li><li><p><strong>Meet us there</strong><br />Your guide has the rest.</p></li></ol><h3>Before you book</h3><p>We stay out of the water here: the creek is home to a protected fish. If your plans change, you can move your payment to another trip once, within three months. Bookings aren’t refundable.</p><h3>Booking box</h3><ul data-rte-list=\"default\"><li><p>Single-income: Single-income means only one parent earns a paycheck.</p></li><li><p>Free spot button: For lower-income families</p></li><li><p>Free spot: Free spots are for lower-income families only. It’s on the honor system, so we don’t ask for proof of income. More families ask than we can welcome, so a spot isn’t guaranteed. Send your request, with nothing to pay now, and we’ll let you know.</p></li><li><p>Credit: Moving your payment from an earlier trip? <a href=\"mailto:miranda@familyadventuresquad.org\" rel=\"noopener\">Email Miranda</a> before you book.</p></li></ul>",
+      "description_html": "<p>Big boulders to climb and slide back down, waterfalls rushing through a rocky gorge, and a picnic by the creek. Our spring favorite.</p><p>Sunday, April 11, 2027, 10:30 a.m. — 1:00 p.m.</p><ul data-rte-list=\"default\"><li><p>Sun, Apr 11</p></li><li><p>10:30 am to 1 pm</p></li><li><p>East Bay</p></li><li><p>All ages</p></li><li><p>Easy</p></li><li><p>2.4 miles</p></li></ul><h3>What the kids will do</h3><ul data-rte-list=\"default\"><li><p>Climb boulders and slide back down</p></li><li><p>Watch waterfalls rush through a rocky gorge</p></li><li><p>Turn rock detective on the creek’s sandy banks</p></li><li><p>Look for newts, lizards and spring wildflowers</p></li></ul><h3>Included</h3><ul data-rte-list=\"default\"><li><p>Guided walk and scavenger hunt</p></li><li><p>Craft and a treat for each child</p></li><li><p>Digital guide and packing checklist</p></li><li><p>First-aid kit</p></li></ul><h3>Not included</h3><ul data-rte-list=\"default\"><li><p>Food</p></li><li><p>Ice cream afterward, if you want it</p></li></ul><h3>Bring</h3><ul data-rte-list=\"default\"><li><p>Lunch, snacks and water</p></li><li><p>Shoes with good grip</p></li></ul><h3>After you book</h3><ol data-rte-list=\"default\"><li><p><strong>Check your email</strong><br />It has the meeting point, parking notes and packing list.</p></li><li><p><strong>Meet us there</strong><br />Your guide has the rest.</p></li></ol><h3>Before you book</h3><p>We stay out of the water here: the creek is home to a protected fish. Plans change with kids. You can move your booking to another trip once, within three months. We don’t give refunds.</p><h3>Booking box</h3><ul data-rte-list=\"default\"><li><p>Early bird: until April 4</p></li><li><p>Single-income: Single-income means only one parent earns a paycheck.</p></li><li><p>Free spot button: For lower-income families</p></li><li><p>Free spot: Free spots are for lower-income families only. It’s on the honor system, we don’t ask for proof of income. There is more interest than we can accommodate, so free spots aren’t guaranteed. Send your request, with nothing to pay, and we’ll contact you if we can welcome your family.</p></li><li><p>Credit: Credit from an earlier trip? Book as usual and enter your code at checkout. No code yet? <a href=\"https://familyadventuresquad.org/contact-us\" rel=\"noopener\">Contact us</a>.</p></li></ul>",
       "currency": "USD",
       "variants": [
         {
           "options": {
             "Household": "Single-income family",
-            "Children": "Up to 2",
-            "Rate": "Early bird (until Apr. 4)"
-          },
-          "price": "74.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "Up to 2",
-            "Rate": "Regular (after Apr. 4)"
+            "Children": "Up to 2"
           },
           "price": "84.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "74.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Single-income family",
-            "Children": "3",
-            "Rate": "Early bird (until Apr. 4)"
-          },
-          "price": "94.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "3",
-            "Rate": "Regular (after Apr. 4)"
+            "Children": "3"
           },
           "price": "104.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "94.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Single-income family",
-            "Children": "4",
-            "Rate": "Early bird (until Apr. 4)"
-          },
-          "price": "114.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "4",
-            "Rate": "Regular (after Apr. 4)"
+            "Children": "4"
           },
           "price": "124.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "114.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Single-income family",
-            "Children": "5+",
-            "Rate": "Early bird (until Apr. 4)"
-          },
-          "price": "134.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Single-income family",
-            "Children": "5+",
-            "Rate": "Regular (after Apr. 4)"
+            "Children": "5+"
           },
           "price": "144.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "134.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
-            "Children": "Up to 2",
-            "Rate": "Early bird (until Apr. 4)"
-          },
-          "price": "89.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "Up to 2",
-            "Rate": "Regular (after Apr. 4)"
+            "Children": "Up to 2"
           },
           "price": "99.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "89.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
-            "Children": "3",
-            "Rate": "Early bird (until Apr. 4)"
-          },
-          "price": "109.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "3",
-            "Rate": "Regular (after Apr. 4)"
+            "Children": "3"
           },
           "price": "119.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "109.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
-            "Children": "4",
-            "Rate": "Early bird (until Apr. 4)"
-          },
-          "price": "129.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "4",
-            "Rate": "Regular (after Apr. 4)"
+            "Children": "4"
           },
           "price": "139.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "129.00",
           "stock": 8
         },
         {
           "options": {
             "Household": "Dual-income family",
-            "Children": "5+",
-            "Rate": "Early bird (until Apr. 4)"
-          },
-          "price": "149.00",
-          "on_sale": false,
-          "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Dual-income family",
-            "Children": "5+",
-            "Rate": "Regular (after Apr. 4)"
+            "Children": "5+"
           },
           "price": "159.00",
-          "on_sale": false,
+          "on_sale": true,
+          "sale_price": "149.00",
           "stock": 8
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "Up to 2",
-            "Rate": "Early bird (until Apr. 4)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "Up to 2",
-            "Rate": "Regular (after Apr. 4)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "3",
-            "Rate": "Early bird (until Apr. 4)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "3",
-            "Rate": "Regular (after Apr. 4)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "4",
-            "Rate": "Early bird (until Apr. 4)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "4",
-            "Rate": "Regular (after Apr. 4)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "5+",
-            "Rate": "Early bird (until Apr. 4)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
-        },
-        {
-          "options": {
-            "Household": "Every 10th spot (free)",
-            "Children": "5+",
-            "Rate": "Regular (after Apr. 4)"
-          },
-          "price": "0.00",
-          "on_sale": false,
-          "unlimited": true
         }
       ],
       "images": [
@@ -2459,7 +1062,7 @@
           "alt": "A tadpole on a rock in clear, shallow water"
         }
       ],
-      "updated": "2026-12-31T04:35:35.296000Z"
+      "updated": "2026-12-31T20:26:24.624000Z"
     }
   ]
 }
