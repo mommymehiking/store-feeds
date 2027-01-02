@@ -147,7 +147,7 @@
           "price": "84.00",
           "on_sale": true,
           "sale_price": "74.00",
-          "stock": 7
+          "stock": 6
         },
         {
           "options": {
@@ -330,7 +330,7 @@
           },
           "price": "100.00",
           "on_sale": false,
-          "stock": 7
+          "stock": 6
         },
         {
           "options": {
@@ -613,7 +613,7 @@
           "price": "135.00",
           "on_sale": true,
           "sale_price": "115.00",
-          "stock": 24
+          "stock": 22
         }
       ],
       "images": [
